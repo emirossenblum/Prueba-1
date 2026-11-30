@@ -1,6 +1,125 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4495666007",
+    "titulo": "Production Supervisor",
+    "empresa": "Flowserve Corporation",
+    "ubicacion": "Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/production-supervisor-at-flowserve-corporation-4495666007",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4495666007",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496334568",
+    "titulo": "Técnico eléctrico",
+    "empresa": "STIB Ingeniería de Aplicación",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-el%C3%A9ctrico-at-stib-ingenier%C3%ADa-de-aplicaci%C3%B3n-4496334568",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4496334568",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494285670",
+    "titulo": "Data Entry Semi Sr",
+    "empresa": "Nodo Paid Media Solutions",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-29T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/data-entry-semi-sr-at-nodo-paid-media-solutions-4494285670",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4494285670",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496056078",
+    "titulo": "Especialista en marketing",
+    "empresa": "Yukteswar Import",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-29T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/especialista-en-marketing-at-yukteswar-import-4496056078",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4496056078",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496063808",
+    "titulo": "CADRE SUPERIEUR DE SANTE - PÔLE DE PSYCHIATRIE ET INFANTO-JUVÉNILE",
+    "empresa": "CENTRE HOSPITALIER DE JONZAC",
+    "ubicacion": "Cañada de Gómez, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-29T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/cadre-superieur-de-sante-p%C3%B4le-de-psychiatrie-et-infanto-juv%C3%A9nile-at-centre-hospitalier-de-jonzac-4496063808",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4496063808",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Cañada de Gómez, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4454337278",
+    "titulo": "Machinist",
+    "empresa": "The Timken Company",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-29T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/machinist-at-the-timken-company-4454337278",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4454337278",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496080776",
+    "titulo": "Médico(A) Medi‐Spa A Bordo De Crucero | Inglés Avanzado Requerido",
+    "empresa": "OneSpaWorld",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-29T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/m%C3%A9dico-a-medi%E2%80%90spa-a-bordo-de-crucero-ingl%C3%A9s-avanzado-requerido-at-onespaworld-4496080776",
+    "descripcion": null,
+    "capturado": "2026-11-30T11:47:44.726130",
+    "id": "linkedin:4496080776",
+    "motivos_descarte": [
+      "ingles_alto: «ingles avanzado»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4495395498",
     "titulo": "Directional Drillers and MWD Engineers",
     "empresa": "Total Directional Services, LLC",
