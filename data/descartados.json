@@ -1,6 +1,329 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4494825681",
+    "titulo": "Experto en Ventas B2B",
+    "empresa": "MeCubro",
+    "ubicacion": "Buenos Aires y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/experto-en-ventas-b2b-at-mecubro-4494825681",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494825681",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494860111",
+    "titulo": "Inspector/a de Calidad",
+    "empresa": "Clusterciar",
+    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-a-de-calidad-at-clusterciar-4494860111",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494860111",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496734690",
+    "titulo": "Contador(a) Público(a) Nacional SSr",
+    "empresa": "Julio Bellone y Asociados",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/contador-a-p%C3%BAblico-a-nacional-ssr-at-julio-bellone-y-asociados-4496734690",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496734690",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496729751",
+    "titulo": "Analista Senior de Administración. Contador o Licenciado en administración",
+    "empresa": "Julio Bellone y Asociados",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-senior-de-administraci%C3%B3n-contador-o-licenciado-en-administraci%C3%B3n-at-julio-bellone-y-asociados-4496729751",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496729751",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496561492",
+    "titulo": "Calderistas / Compresoristas Industriales",
+    "empresa": "CALYCON S.A.",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/calderistas-compresoristas-industriales-at-calycon-s-a-4496561492",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496561492",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496569268",
+    "titulo": "Vendedor Call Center",
+    "empresa": "Litoral Movil",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-call-center-at-litoral-movil-4496569268",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496569268",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496554857",
+    "titulo": "Supervisor de taller metalurgico",
+    "empresa": "Porta Hnos. S.A.",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-taller-metalurgico-at-porta-hnos-s-a-4496554857",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496554857",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "F3388BE8DD1945BB61373E686DCF3405",
+    "titulo": "Técnico/a de Electrónica y Pantallas LED en Cordoba Capital",
+    "empresa": "Patocchi Passera",
+    "ubicacion": "Córdoba, Córdoba",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T20:00:03",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-de-electronica-y-pantallas-led-en-cordoba-capital-en-cordoba-F3388BE8DD1945BB61373E686DCF3405",
+    "descripcion": "En TNX buscamos sumar una persona a nuestro equipo técnico en expansión. Si te apasiona la electrónica, el armado y la tecnología audiovisual, esta oportunidad es para vos. Principales responsabilidades: Armado y ensamblado de pantallas LED (integración de módulos y componentes). Reparación y mantenimiento de equipos LED, sonido e iluminación. Instalaciones técnicas en locaciones comerciales, eventos, shoppings y centros de salud . Requisitos del perfil: Formación: Egresado/a de colegio técnico, y/o con experiencia y base sólida en electrónica. Experiencia previa: Valoramos experiencia en reparación de celulares, televisores, computadoras, equipos de sonido, iluminación o cableado. Disponibilidad horaria: Flexibilidad.-Requerimientos- Educación mínima: Terciario 3 años de experiencia Edad: entre 22 y 45 años Palabras clave: tecnologo, tecnico, tech, technician, technology, tecnologia, technologist",
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "computrabajo:F3388BE8DD1945BB61373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "14D1833A6B55639861373E686DCF3405",
+    "titulo": "Operador de centro de mecanizado",
+    "empresa": "Consultores de Empresas",
+    "ubicacion": "Rosario, Santa Fe",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T19:59:28",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-centro-de-mecanizado-en-rosario-14D1833A6B55639861373E686DCF3405",
+    "descripcion": "Desde Consultores de Empresas nos encontramos en la búsqueda de un Operador de Centro de Mecanizado para importante empresa ubicada en Rosario. Requisitos excluyentes: Técnico mecánico, electromecánico o afín, con título secundario finalizado. Experiencia comprobable mínima de 1 año en operación de centros de mecanizado de 3 y 4 ejes. Se valorará: Experiencia en centros de mecanizado de 5 ejes. Experiencia en el rubro metalúrgico. Residir en Rosario o localidades aledañas.-Requerimientos- Educación mínima: Secundaria años de experiencia Palabras clave: operator, operario, operator",
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "computrabajo:14D1833A6B55639861373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "B30D80DE35038F2B61373E686DCF3405",
+    "titulo": "Editor/a con perfil tecnológico para formarse como Analista PIM",
+    "empresa": "CRITERIA Smart Cataloging",
+    "ubicacion": "Mar del Plata, Buenos Aires",
+    "modalidad": null,
+    "salario": "$ 1.200.000",
+    "fecha_publicacion": "2026-11-30T15:58:37",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-editora-con-perfil-tecnologico-para-formarse-como-analista-pim-en-mar-del-plata-B30D80DE35038F2B61373E686DCF3405",
+    "descripcion": "Sobre CRITERIA CRITERIA es una agencia chica, especializada en una sola cosa: la gestión de información de producto (PIM). Ordenamos, limpiamos y completamos los catálogos de empresas que venden en web, ecommerce y marketplaces, con proyectos en Argentina, México, Uruguay, España y Estados Unidos. Somos un equipo de seis personas y estamos creciendo. Por qué buscamos un perfil editorial Para nosotros, ordenar un catálogo no es un trabajo técnico: es un trabajo editorial. Una misma marca escrita de cinco formas - con tilde, sin tilde, con espacio, en mayúscula - para el sistema son cinco marcas distintas. Los filtros dejan de funcionar, el buscador no encuentra el producto y el cliente termina comprando en otro lado. Es más fácil enseñarle lo técnico a alguien que cuida el lenguaje que enseñarle edición a un técnico. Por eso la formación como Analista PIM corre por nuestra cuenta. A quién buscamos Experiencia en edición, corrección o redacción, de 3 a 5 años. Afinidad con la tecnología: planillas, sistemas y herramientas nuevas que no asustan. Inglés fluido, leído y hablado: trabajamos con clientes y plataformas en inglés. Lo que más valoramos Un catálogo tiene miles de productos y nunca va a estar perfecto. No todos los errores pesan lo mismo: una coma de más en una descripción puede esperar; un talle mal cargado deja un producto afuera de la búsqueda. Buscamos a alguien con ojo para el detalle que también sepa levantar la vista, distinguir lo prioritario de lo secundario y entregar a tiempo. La perfección no existe, pero en el camino de hallarla podemos encontrarnos con la excelencia. Qué vas a hacer Sanear y normalizar información de producto: atributos, categorías, vocabularios controlados. Diseñar y aplicar taxonomías para catálogos de distintos rubros. Trabajar dentro de plataformas PIM como Akeneo, Sales Layer o Plytix. Qué ofrecemos Formación completa como Analista PIM, a cargo del equipo. Proyectos reales con empresas de varios países. [Modalidad: remota / híbrida] [Freelance] · [Carga horaria variable] El desafío No es un trabajo para dejar de ser editor/a. Es la oportunidad de llevar el oficio a un lugar donde todavía casi nadie lo aplica. El proceso incluye una entrevista y una prueba práctica sobre un catálogo real, anonimizado. Si te interesa, esperamos tu CV.-Requerimientos- Educación mínima: Universitario 3 años de experiencia Palabras clave: analyst",
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "computrabajo:B30D80DE35038F2B61373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mar del Plata, Buenos Aires»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "617F97BF4879B1A661373E686DCF3405",
+    "titulo": "Operadores/as de producción",
+    "empresa": "CONCEPTO EMPRESARIO S.A.",
+    "ubicacion": "Pérez, Santa Fe",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T13:59:28",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadoresas-de-produccion-perez-zavalla-en-perez-617F97BF4879B1A661373E686DCF3405",
+    "descripcion": "Nos encontramos en búsqueda de operadores/as de producción para industria metalúrgica del Gran Rosario. La búsqueda se orienta a candidatos/as que cuenten con experiencia previa en producción en plantas industriales, preferentemente con conocimientos en el manejo de puente grúa, que sean proactivos, con ganas de trabajar y con un alto compromiso con las tareas. Se requiere: • Título técnico o secundario completo bajo otra modalidad. • Lugar de residencia: Perez, Zavalla, Soldini, zona oeste de Rosario. • Movilidad propia (pref) • Amplia disponibilidad horaria para trabajar en turnos rotativos. Esperamos tu postulación. -Requerimientos- Educación mínima: Secundaria 1 año de experiencia Conocimientos: Producción, Manejo de máquinas Palabras clave: production, produce, fabricacion, manufactoring, elaboracion, making, manufactura, produccion",
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "computrabajo:617F97BF4879B1A661373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Pérez, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496393711",
+    "titulo": "Importante Clínica Estética selecciona un/a Responsable de Marketing Digital y Contenidos",
+    "empresa": "Universia Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/importante-cl%C3%ADnica-est%C3%A9tica-selecciona-un-a-responsable-de-marketing-digital-y-contenidos-at-universia-argentina-4496393711",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496393711",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494561444",
+    "titulo": "Quality Analyst",
+    "empresa": "ChampionX",
+    "ubicacion": "Añelo, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/quality-analyst-at-championx-4494561444",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494561444",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Añelo, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494560668",
+    "titulo": "Analista de Gestión Documental",
+    "empresa": "Clusterciar",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-gesti%C3%B3n-documental-at-clusterciar-4494560668",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494560668",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496351365",
+    "titulo": "Softwareista / Especialista en Automatización Industrial",
+    "empresa": "CALYCON S.A.",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/softwareista-especialista-en-automatizaci%C3%B3n-industrial-at-calycon-s-a-4496351365",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496351365",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494538232",
+    "titulo": "Planificador - Programador de Obra Neuquen",
+    "empresa": "INCRO",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/planificador-programador-de-obra-neuquen-at-incro-4494538232",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494538232",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494561515",
+    "titulo": "COORDINADOR DE SERVICIOS GENERALES",
+    "empresa": "Clusterciar",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/coordinador-de-servicios-generales-at-clusterciar-4494561515",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494561515",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496534661",
+    "titulo": "ASESOR COMERCIAL - Córdoba",
+    "empresa": "SanCor Salud Grupo de Medicina Privada",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-c%C3%B3rdoba-at-sancor-salud-grupo-de-medicina-privada-4496534661",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4496534661",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494525793",
+    "titulo": "Inspector Técnico de Obras Mecánica Piping",
+    "empresa": "Clusterciar",
+    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-11-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-t%C3%A9cnico-de-obras-mec%C3%A1nica-piping-at-clusterciar-4494525793",
+    "descripcion": null,
+    "capturado": "2026-12-01T12:58:29.208977",
+    "id": "linkedin:4494525793",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4495666007",
     "titulo": "Production Supervisor",
     "empresa": "Flowserve Corporation",
@@ -2588,364 +2911,6 @@
     "id": "linkedin:4465775184",
     "motivos_descarte": [
       "ubicacion fuera de zona: «San Carlos de Bariloche, Provincia de Río Negro, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490990873",
-    "titulo": "Bilingual Content Creator",
-    "empresa": "Formulated Automation",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/bilingual-content-creator-at-formulated-automation-4490990873",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490990873",
-    "motivos_descarte": [
-      "ingles_alto: «bilingual»",
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490195048",
-    "titulo": "Guardia de Seguridad Ronda Puertos Cruceros",
-    "empresa": "Allied Universal",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/guardia-de-seguridad-ronda-puertos-cruceros-at-allied-universal-4490195048",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490195048",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490955939",
-    "titulo": "Tuyển giáo viên và nhân viên tiếng Nhật",
-    "empresa": "Du học Nhật Bản Thanh Giang",
-    "ubicacion": "Cutral Có, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/tuy%E1%BB%83n-gi%C3%A1o-vi%C3%AAn-v%C3%A0-nh%C3%A2n-vi%C3%AAn-ti%E1%BA%BFng-nh%E1%BA%ADt-at-du-h%E1%BB%8Dc-nh%E1%BA%ADt-b%E1%BA%A3n-thanh-giang-4490955939",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490955939",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Cutral Có, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "8D0002A2DF3DA02C61373E686DCF3405",
-    "titulo": "Bioquímico/a Cobertura Eventual (Turno Tarde)",
-    "empresa": "Grupo Gamma",
-    "ubicacion": "Rosario, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T18:42:50",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-bioquimicoa-cobertura-eventual-turno-tarde-en-rosario-8D0002A2DF3DA02C61373E686DCF3405",
-    "descripcion": "En Grupo Gamma, incorporaremos un/a Bioquímico/a para realizar una cobertura eventual en el laboratorio del Hospital Privado de Rosario. Buscamos un perfil dinámico, con vocación de servicio y precisión técnica para sumarse a un equipo de trabajo consolidado. Tus desafíos principales serán: Procesamiento y validación Gestión y atención: consultas de profesionales y de recepción Toma de muestra Requisitos excluyentes: Formación: Título universitario de Bioquímico/a y matrícula profesional vigente. Experiencia: Mínimo 6 meses en laboratorios de análisis clínicos y práctica comprobable en extracción de sangre venosa y arterial. Disponibilidad horaria: Lunes a viernes de 14 a 22h y sábados por medio de 6 a 14h. Conocimientos valorados (no excluyentes): Operación de equipos automatizados cobas ROCHE. Manejo del sistema informático de laboratorio Infinity. ¿Qué ofrecemos? Contratación formal bajo relación de dependencia (modalidad eventual). Ubicación: Rosario Si cumplís con los requisitos y te resulta de interés la propuesta ¡esperamos tu postulación!. -Requerimientos- Educación mínima: Universitario 2 años de experiencia",
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "computrabajo:8D0002A2DF3DA02C61373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489789209",
-    "titulo": "Director de obra",
-    "empresa": "Oddino Arquitectura",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/director-de-obra-at-oddino-arquitectura-4489789209",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489789209",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489704520",
-    "titulo": "(Mendoza) Creador de Contenido Junior",
-    "empresa": "Escuela de Steel Framing",
-    "ubicacion": "Mendoza, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/mendoza-creador-de-contenido-junior-at-escuela-de-steel-framing-4489704520",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489704520",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490690467",
-    "titulo": "Analista Semi Sr. de Relaciones Institucionales",
-    "empresa": "HumanArt+",
-    "ubicacion": "Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-semi-sr-de-relaciones-institucionales-at-humanart%2B-4490690467",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490690467",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489723253",
-    "titulo": "Supervisor de QA/QC",
-    "empresa": "Chediack",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-qa-qc-at-chediack-4489723253",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489723253",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490946897",
-    "titulo": "Auxiliar de depósito - PORTAL ROSARIO SHOPPING",
-    "empresa": "GRUPO CETROGAR",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/auxiliar-de-dep%C3%B3sito-portal-rosario-shopping-at-grupo-cetrogar-4490946897",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490946897",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490909383",
-    "titulo": "Operador/a Telefónico - Centro de Contacto - Rosario",
-    "empresa": "Avalian",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-a-telef%C3%B3nico-centro-de-contacto-rosario-at-avalian-4490909383",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490909383",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489762212",
-    "titulo": "JEFE DE GESTIÓN DE NEGOCIOS VITUS - Buenos Aires / Córdoba",
-    "empresa": "SanCor Salud Grupo de Medicina Privada",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/jefe-de-gesti%C3%B3n-de-negocios-vitus-buenos-aires-c%C3%B3rdoba-at-sancor-salud-grupo-de-medicina-privada-4489762212",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489762212",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490102141",
-    "titulo": "Técnico operario en control de plagas",
-    "empresa": "Grupo Omega sucursal Santa Fe",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-operario-en-control-de-plagas-4490102141",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490102141",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4483730377",
-    "titulo": "Analista FPPA Senior - Capitalinas",
-    "empresa": "Holcim Argentina",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-fppa-senior-capitalinas-at-holcim-argentina-4483730377",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4483730377",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490968088",
-    "titulo": "VIGILADOR GENERAL - FEDERACION, ENTRE RIOS.",
-    "empresa": "Securion",
-    "ubicacion": "Federación, Provincia de Entre Ríos, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vigilador-general-federacion-entre-rios-at-securion-4490968088",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490968088",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Federación, Provincia de Entre Ríos, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490930324",
-    "titulo": "Mesa de Ayuda Service Desk IT SSR",
-    "empresa": "YEL Solutions",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/mesa-de-ayuda-service-desk-it-ssr-at-yel-solutions-4490930324",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490930324",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489748798",
-    "titulo": "Joint Venture Senior Analyst, Caba. (Advanced English Level)",
-    "empresa": "Adecco",
-    "ubicacion": "Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/joint-venture-senior-analyst-caba-advanced-english-level-at-adecco-4489748798",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489748798",
-    "motivos_descarte": [
-      "ingles_alto: «advanced english»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4390940771",
-    "titulo": "Operaciones de Equipo RCD",
-    "empresa": "SLB",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operaciones-de-equipo-rcd-at-slb-4390940771",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4390940771",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4489787178",
-    "titulo": "Operador de Atencion al cliente",
-    "empresa": "Randstad Argentina",
-    "ubicacion": "Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-atencion-al-cliente-at-randstad-argentina-4489787178",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4489787178",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490104653",
-    "titulo": "Supervisor/a de Centro de Operaciones Remotas",
-    "empresa": "Pan American Energy",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/supervisor-a-de-centro-de-operaciones-remotas-at-pan-american-energy-4490104653",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490104653",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490919131",
-    "titulo": "ASESOR COMERCIAL TELEFÓNICO",
-    "empresa": "Voicenter S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-telef%C3%B3nico-at-voicenter-s-a-4490919131",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490919131",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490962337",
-    "titulo": "Operario/a de Mantenimiento - Córdoba",
-    "empresa": "La Anónima",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operario-a-de-mantenimiento-c%C3%B3rdoba-at-la-an%C3%B3nima-4490962337",
-    "descripcion": null,
-    "capturado": "2026-11-17T11:36:51.499737",
-    "id": "linkedin:4490962337",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
     ]
   }
 ]
