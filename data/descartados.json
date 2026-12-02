@@ -1,6 +1,295 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4496621167",
+    "titulo": "productor asesor de seguros generales",
+    "empresa": "compañia de seguros",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-02T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/productor-asesor-de-seguros-generales-4496621167",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496621167",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497263494",
+    "titulo": "Analista de Ciberseguridad",
+    "empresa": "Hospital Privado Universitario de Córdoba",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-02T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-ciberseguridad-at-hospital-privado-universitario-de-c%C3%B3rdoba-4497263494",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4497263494",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497656236",
+    "titulo": "Vendedor/a de Productos Bancarios Ventas en Frío a Mercado Abierto (Excluyente)",
+    "empresa": "LinkSolution",
+    "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-02T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-de-productos-bancarios-ventas-en-fr%C3%ADo-a-mercado-abierto-excluyente-at-linksolution-4497656236",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4497656236",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "bumeran",
+    "portal_id": "1118683979",
+    "titulo": "Recepcionista Eventual – Cobertura de Ausencias",
+    "empresa": "OSP Sarmiento|Grupo Cem|GOSD|MDZ",
+    "ubicacion": "Mendoza, Mendoza",
+    "modalidad": "presencial",
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T10:43:50",
+    "url": "https://www.bumeran.com.ar/empleos/recepcionista-eventual-cobertura-de-ausencias-osp-sarmiento-grupo-cem-gosd-mdz-1118683979.html",
+    "descripcion": "Somos un grupo empresario, integrado por compañías líderes en medios de comunicación, publicidad, entretenimiento, construcción y servicios corporativos.A través de nuestras empresas desarrollamos soluciones que conectan marcas, organizaciones y personas, combinando experiencia, innovación y una fuerte orientación a los resultados. Nuestro ecosistema incluye medios digitales de alcance nacional, servicios de comunicación y publicidad, proyectos de infraestructura, experiencias deportivas y de entretenimiento, consultoría especializada y soluciones integrales para empresas y clientes. OSP Sarmiento: https://sarmiento.net/GOSD: https://osd.ar/MDZ: https://www.mdzol.com/ Nos encontramos en la búsqueda de una Recepcionista Eventual para brindar cobertura en nuestra oficina de Ciudad de Mendoza.La posición tendrá como objetivo cubrir de manera eventual vacaciones, licencias, ausencias imprevistas o necesidades puntuales, por lo que buscamos una persona con disponibilidad y flexibilidad para incorporarse cuando sea necesario.Principales responsabilidades: Atención y recepción de colaboradores, clientes, proveedores y visitas. Atención y derivación de llamadas telefónicas. Recepción y distribución de documentación y correspondencia. Gestión de mensajería y tareas administrativas generales. Organización y seguimiento de las tareas propias de la recepción. Brindar soporte ante situaciones puntuales o urgencias. Colaborar con distintas áreas de acuerdo con las necesidades de la oficina. Requisitos: Requisitos: Experiencia previa en recepción, atención al público o tareas administrativas. Muy buen trato y habilidades de comunicación. Organización, responsabilidad y autonomía. Buena predisposición y capacidad para resolver situaciones cotidianas. Manejo de herramientas informáticas. Disponibilidad para realizar coberturas eventuales. Lugar de trabajo: Ciudad de Mendoza, Mendoza.Modalidad: Eventual, según necesidad de cobertura.",
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "bumeran:1118683979",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496756076",
+    "titulo": "Comercial - Lubricantes y Combustible",
+    "empresa": "Main Clue",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/comercial-lubricantes-y-combustible-at-main-clue-4496756076",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496756076",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494856827",
+    "titulo": "Booking Specialist Night shift (No Cold Calling! - Earn in USD)",
+    "empresa": "Solvo Global",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/booking-specialist-night-shift-no-cold-calling%21-earn-in-usd-at-solvo-global-4494856827",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494856827",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494864604",
+    "titulo": "Responsable de Planificación y Control de Producción",
+    "empresa": "STRADA S.A.",
+    "ubicacion": "Villa Gobernador Gálvez, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/responsable-de-planificaci%C3%B3n-y-control-de-producci%C3%B3n-at-strada-s-a-4494864604",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494864604",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Villa Gobernador Gálvez, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496659024",
+    "titulo": "Argentina - Neuquen: Field Professional I DD - Sperry Drilling",
+    "empresa": "Halliburton",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/argentina-neuquen-field-professional-i-dd-sperry-drilling-at-halliburton-4496659024",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496659024",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494872986",
+    "titulo": "Assistant Operator 2",
+    "empresa": "Expro",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/assistant-operator-2-at-expro-4494872986",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494872986",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494895900",
+    "titulo": "Operadora Call Center GLP",
+    "empresa": "Amarilla Gas",
+    "ubicacion": "Resistencia, Chaco, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operadora-call-center-glp-at-amarilla-gas-4494895900",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494895900",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Resistencia, Chaco, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496607874",
+    "titulo": "Product Designer SR - Digital Accounts & Wealth Mgmt",
+    "empresa": "Naranja X",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/product-designer-sr-digital-accounts-wealth-mgmt-at-naranja-x-4496607874",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496607874",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497019949",
+    "titulo": "Operador (a) de Logística -Eventual - Villa Gobernador",
+    "empresa": "Cargill",
+    "ubicacion": "Gálvez, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-a-de-log%C3%ADstica-eventual-villa-gobernador-at-cargill-4497019949",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4497019949",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Gálvez, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496753709",
+    "titulo": "Liquefaction Field Operator",
+    "empresa": "Serial de la Torre",
+    "ubicacion": "Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/liquefaction-field-operator-at-serial-de-la-torre-4496753709",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496753709",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494876944",
+    "titulo": "Senior Operator 3",
+    "empresa": "Expro",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/senior-operator-3-at-expro-4494876944",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494876944",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4494889393",
+    "titulo": "Operator 1",
+    "empresa": "Expro",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operator-1-at-expro-4494889393",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4494889393",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496637970",
+    "titulo": "BD10-ESG-Fld Svc Rep-Fluid Perf III",
+    "empresa": "Halliburton",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bd10-esg-fld-svc-rep-fluid-perf-iii-at-halliburton-4496637970",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4496637970",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497048095",
+    "titulo": "Cleaner",
+    "empresa": "OCS",
+    "ubicacion": "Nelson, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-01T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/cleaner-at-ocs-4497048095",
+    "descripcion": null,
+    "capturado": "2026-12-02T12:51:05.767350",
+    "id": "linkedin:4497048095",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Nelson, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4494825681",
     "titulo": "Experto en Ventas B2B",
     "empresa": "MeCubro",
@@ -2569,348 +2858,6 @@
     "id": "linkedin:4491301319",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490477769",
-    "titulo": "Pañolero",
-    "empresa": "Constructora Milco SRL",
-    "ubicacion": "General Roca, Provincia de Río Negro, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/pa%C3%B1olero-4490477769",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490477769",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «General Roca, Provincia de Río Negro, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490863409",
-    "titulo": "Asesor comercial",
-    "empresa": "Confort House Construcciones",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-at-confort-house-construcciones-4490863409",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490863409",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4488223968",
-    "titulo": "Corredor inmobiliario",
-    "empresa": "Tansa Inmobiliaria",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/corredor-inmobiliario-at-tansa-inmobiliaria-4488223968",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4488223968",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491452857",
-    "titulo": "Vendedor / Mar del Plata, Buenos Aires.",
-    "empresa": "GRUPO CETROGAR",
-    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-mar-del-plata-buenos-aires-at-grupo-cetrogar-4491452857",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4491452857",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490841516",
-    "titulo": "Guardia de Seguridad Vigilancia Cruceros",
-    "empresa": "Allied Universal",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/guardia-de-seguridad-vigilancia-cruceros-at-allied-universal-4490841516",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490841516",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4484252879",
-    "titulo": "Responsable Comercial - Rosario o Santa Fe Capital",
-    "empresa": "Air Liquide",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/responsable-comercial-rosario-o-santa-fe-capital-at-air-liquide-4484252879",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4484252879",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4484204248",
-    "titulo": "Responsable Comercial HHC",
-    "empresa": "VitalAire",
-    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/responsable-comercial-hhc-at-vitalaire-4484204248",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4484204248",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4476322764",
-    "titulo": "Operador de RCD 2 - Managed Pressure Drilling",
-    "empresa": "Weatherford",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-rcd-2-managed-pressure-drilling-at-weatherford-4476322764",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4476322764",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4476341032",
-    "titulo": "Operador de Choke 3 - Managed Pressure Drilling",
-    "empresa": "Weatherford",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-choke-3-managed-pressure-drilling-at-weatherford-4476341032",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4476341032",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491834007",
-    "titulo": "Interiorista",
-    "empresa": "Hotel Diamante Calpe",
-    "ubicacion": "Eusebia y Carolina, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/interiorista-at-hotel-diamante-calpe-4491834007",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4491834007",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Eusebia y Carolina, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490857505",
-    "titulo": "Licensed Esthetician",
-    "empresa": "Massage Heights Indianapolis",
-    "ubicacion": "Bandera, Santiago del Estero, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-18T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/licensed-esthetician-at-massage-heights-indianapolis-4490857505",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490857505",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bandera, Santiago del Estero, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "70322DE70810F76461373E686DCF3405",
-    "titulo": "Encargado/a de Sala de Operadores – Importante Empresa Local",
-    "empresa": "Del castillo & Rossi Advisors - Human Capital",
-    "ubicacion": "Rosario, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T13:46:28",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargadoa-de-sala-de-operadores-importante-empresa-local-en-rosario-70322DE70810F76461373E686DCF3405",
-    "descripcion": "Encargado/a de Sala de Operadores Importante Empresa Local · Para nuestro cliente Importante Empresa Local, nos encontramos en la búsqueda de un Encargado/a de Sala de Operadores. · Responsabilidades principales: · Supervisar el desempeño diario del equipo de operadores. Controlar la calidad del servicio y asegurar el cumplimiento de los estándares establecidos. Monitorear sistemas y visualizar imágenes en tiempo real. Visualización de imágenes y soluciones técnicas de funcionamiento. Elaborar reportes de gestión y colaborar en la mejora continua de los procesos. · Requisitos: · Formación: Ingenieros Electrónicos, Electricistas o Técnicos (Preferentemente). Se valorarán también otros perfiles con experiencia en coordinación de equipos y orientación técnica. Experiencia previa en roles de supervisión o coordinación de equipos. Habilidades de liderazgo, comunicación efectiva y orientación a resultados. Disponibilidad horaria flexible (Preferentemente). · Jornada laboral: · Lunes a Viernes de 8:30 a 17:45 hs. · Se ofrece: · Incorporación a una empresa en crecimiento y con proyección. Relación de dependencia y condiciones acordes al mercado. Oportunidad de desarrollo profesional.-Requerimientos- Educación mínima: Terciario años de experiencia Palabras clave: residente, encargado, supervisor, subgerente, responsable, coordinador, gestor, capitan",
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "computrabajo:70322DE70810F76461373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491424919",
-    "titulo": "Bilingual Content Creator",
-    "empresa": "Formulated Automation",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/bilingual-content-creator-at-formulated-automation-4491424919",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4491424919",
-    "motivos_descarte": [
-      "ingles_alto: «bilingual»",
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490468893",
-    "titulo": "Ejecutivo de Ventas - Córdoba",
-    "empresa": "BIC",
-    "ubicacion": "Córdoba y alrededores, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-c%C3%B3rdoba-at-bic-4490468893",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490468893",
-    "motivos_descarte": [
-      "ventas: «ventas»",
-      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490449437",
-    "titulo": "Fonoaudiólogo/a",
-    "empresa": "Instituto Vida Plena",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/fonoaudi%C3%B3logo-a-at-instituto-vida-plena-4490449437",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490449437",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491415125",
-    "titulo": "Analista de Contabilidad General",
-    "empresa": "Claro Argentina",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-contabilidad-general-at-claro-argentina-4491415125",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4491415125",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490473794",
-    "titulo": "Consultor/a Semi-Senior Contable-Financiero",
-    "empresa": "Consultora El Pez",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/consultor-a-semi-senior-contable-financiero-at-consultora-el-pez-4490473794",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4490473794",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4390939786",
-    "titulo": "Operaciones de Fractura",
-    "empresa": "SLB",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operaciones-de-fractura-at-slb-4390939786",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4390939786",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4362530999",
-    "titulo": "AR - Veladero - Senior Mine Engineer Short Term Planner",
-    "empresa": "Barrick Gold Corporation",
-    "ubicacion": "Villa Mercedes, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/ar-veladero-senior-mine-engineer-short-term-planner-at-barrick-mining-corporation-4362530999",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4362530999",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Villa Mercedes, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4465775184",
-    "titulo": "AUXILIAR C DE MANTENIMIENTO - Bariloche",
-    "empresa": "Aeropuertos Argentina",
-    "ubicacion": "San Carlos de Bariloche, Provincia de Río Negro, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/auxiliar-c-de-mantenimiento-bariloche-at-aeropuertos-argentina-4465775184",
-    "descripcion": null,
-    "capturado": "2026-11-18T11:45:39.078477",
-    "id": "linkedin:4465775184",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Carlos de Bariloche, Provincia de Río Negro, Argentina»"
     ]
   }
 ]
