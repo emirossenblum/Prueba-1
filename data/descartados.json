@@ -1,5 +1,56 @@
 [
   {
+    "portal": "linkedin",
+    "portal_id": "4497717307",
+    "titulo": "PR Specialist",
+    "empresa": "Formulated Automation",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-05T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/pr-specialist-at-formulated-automation-4497717307",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4497717307",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496166480",
+    "titulo": "Ejecutivo de ventas de plan de ahorro",
+    "empresa": "Car One",
+    "ubicacion": "Tortuguitas, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-05T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-de-plan-de-ahorro-at-car-one-4496166480",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4496166480",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498843732",
+    "titulo": "Operario/a de producción",
+    "empresa": "Terragene",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-05T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operario-a-de-producci%C3%B3n-at-terragene-4498843732",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4498843732",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
     "portal": "computrabajo",
     "portal_id": "C17E4DA9D2A49EDC61373E686DCF3405",
     "titulo": "Operador de Torno",
@@ -32,6 +83,108 @@
     "motivos_descarte": [
       "ventas: «ventas»",
       "ubicacion fuera de zona: «Rosario, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496149649",
+    "titulo": "Inspector tecnico de obra E&I QAQC",
+    "empresa": "Clusterciar",
+    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-tecnico-de-obra-e-i-qaqc-at-clusterciar-4496149649",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4496149649",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497567687",
+    "titulo": "Brand Manager",
+    "empresa": "Scale Up Recruiting Partners",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/brand-manager-at-scale-up-recruiting-partners-4497567687",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4497567687",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496155411",
+    "titulo": "Inspector/a Técnico/a de Obra – Mecánica y Piping (QA/QC)",
+    "empresa": "Clusterciar",
+    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-a-t%C3%A9cnico-a-de-obra-%E2%80%93-mec%C3%A1nica-y-piping-qa-qc-at-clusterciar-4496155411",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4496155411",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498510418",
+    "titulo": "(Fluent English) Customer Support Consultant (Remote)",
+    "empresa": "SupportYourApp",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/fluent-english-customer-support-consultant-remote-at-supportyourapp-4498510418",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4498510418",
+    "motivos_descarte": [
+      "ingles_alto: «fluent english»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498294272",
+    "titulo": "Openroad Designer / Diseñador/a de Openroad",
+    "empresa": "Bechtel Corporation",
+    "ubicacion": "San Juan, San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/openroad-designer-dise%C3%B1ador-a-de-openroad-at-bechtel-corporation-4498294272",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4498294272",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498821981",
+    "titulo": "Field Operador 2 - Tubular Running Services",
+    "empresa": "Weatherford",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-04T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/field-operador-2-tubular-running-services-at-weatherford-4498821981",
+    "descripcion": null,
+    "capturado": "2026-12-05T18:59:39.413929",
+    "id": "linkedin:4498821981",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
     ]
   },
   {
@@ -2451,313 +2604,6 @@
     "id": "linkedin:4450617100",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492316073",
-    "titulo": "Responsable Contable/ Administrativo SALTA",
-    "empresa": "Consultora CYPSA de RRHH",
-    "ubicacion": "Salta, Salta, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-21T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/responsable-contable-administrativo-salta-at-consultora-cypsa-de-rrhh-4492316073",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492316073",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Salta, Salta, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "5FB09DF01279C7F461373E686DCF3405",
-    "titulo": "Asesor Comercial Aqualis Cobertura de Salud",
-    "empresa": "PERSONAS EN VENTAS",
-    "ubicacion": "San Nicolás, Capital Federal",
-    "modalidad": null,
-    "salario": "$ 1.000.000",
-    "fecha_publicacion": "2026-11-20T15:31:37",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-de-cobertura-de-salud-aqualis-en-san-nicolas-5FB09DF01279C7F461373E686DCF3405",
-    "descripcion": "¡Desde Personas en Ventas nos encontramos acompañando a la Empresa AQUALIS en la búsqueda de Talentos Comerciales para sus Equipos de Ventas! ¿Te apasiona el mundo de las ventas y te interesa formar parte de Empresa con amplia trayectoria en Salud? ¡Queremos conocerte! AQUALIS - COBERTURA DE SALUD - Nacemos tras décadas de construir una obra social leal y confiable. Hoy evolucionamos para que más personas accedan a una cobertura médica de calidad, con una atención humana, moderna y eficiente. - Nuestra trayectoria nos respalda con experiencia y profesionalismo, y nos impulsa a seguir creciendo, adaptándonos a las necesidades reales de cada asociado. ¿Qué desafíos te esperan? Estamos incorporando a nuestro Equipo Comercial a Personas que compartan nuestro compromiso de acercar una propuesta de cobertura médica de calidad a más personas, que posean iniciativa para la generación de nuevos clientes y que se orienten al cumplimiento de objetivos. Responsabilidades: - Generar nuevas oportunidades comerciales mediante la prospección activa de clientes, tanto presencial como digital. - Gestionar y desarrollar los contactos comerciales asignados por la compañía. - Identificar necesidades y asesorar a potenciales clientes sobre las alternativas de cobertura médica. - Desarrollar oportunidades comerciales en el segmento individual - Gestionar el proceso de venta directa de principio a fin: contacto, asesoramiento, seguimiento y cierre. - Construir relaciones comerciales que favorezcan nuevas oportunidades y generación de referidos. - Cumplir los objetivos comerciales establecidos. Requisitos: • Secundario completo (excluyente) • Experiencia en venta de cobertura de salud (excluyente) • Experiencia comprobable en generación de nuevos clientes. • Orientación al cumplimiento de objetivos. • Habilidades de comunicación, negociación y asesoramiento. • Autonomía, planificación y organización del trabajo. • Manejo de herramientas digitales. Beneficios • Incorporación directa en la Empresa en relación de dependencia. • Sueldo básico + atractivo esquema de comisiones. • Horario: Lunes a viernes de 9 a 18 hs. • Lugar de trabajo: Ciudad autónoma de Buenos Aires (Zona Centro) • Modalidad de asistencia: presencial y remota • Integrarte al Equipo Comercial de una organización con trayectoria y compromiso con la salud de las personas. Si tenés experiencia comercial y motivación para afrontar nuevos desafíos, aguardamos tu postulación. ¡Sumate a AQUALIS y sé parte de nuestro compromiso con la salud y el bienestar de las personas! ¡Te Esperamos! Personas en Ventas Consultora de RRHH exclusiva para Áreas Comerciales. -Requerimientos- Educación mínima: Secundaria 1 año de experiencia Palabras clave: advisor, asesor, salesman, saleswoman, seller, vendedor, comercial, salesperson, health, salut",
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "computrabajo:5FB09DF01279C7F461373E686DCF3405",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491936043",
-    "titulo": "Sports Match Reporter / Data Scout – Argentina, Galvez",
-    "empresa": "FeedConstruct",
-    "ubicacion": "Gálvez, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/sports-match-reporter-data-scout-%E2%80%93-argentina-galvez-at-feedconstruct-4491936043",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491936043",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Gálvez, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492996556",
-    "titulo": "Analista de Reclutamiento y Selección",
-    "empresa": "Main Clue",
-    "ubicacion": "General Roca, Provincia de Río Negro, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-reclutamiento-y-selecci%C3%B3n-at-main-clue-4492996556",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492996556",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «General Roca, Provincia de Río Negro, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491952395",
-    "titulo": "Inspector de obra Civil",
-    "empresa": "Clusterciar",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-de-obra-civil-at-clusterciar-4491952395",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491952395",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491961955",
-    "titulo": "Director Instituto Técnico Potenciar (ITP)",
-    "empresa": "Clusterciar",
-    "ubicacion": "Cipolletti, Provincia de Río Negro, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/director-instituto-t%C3%A9cnico-potenciar-itp-at-clusterciar-4491961955",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491961955",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Cipolletti, Provincia de Río Negro, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492921951",
-    "titulo": "Camarero/a = Funes",
-    "empresa": "SushiClub",
-    "ubicacion": "Funes, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/camarero-a-%3D-funes-at-sushiclub-4492921951",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492921951",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Funes, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491668399",
-    "titulo": "Bilingual Medical Interpreters (Spanish/English)",
-    "empresa": "i-Call International",
-    "ubicacion": "Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/bilingual-medical-interpreters-spanish-english-at-i-call-international-4491668399",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491668399",
-    "motivos_descarte": [
-      "ingles_alto: «bilingual»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492993245",
-    "titulo": "Jr. Firmware Test Engineer",
-    "empresa": "Celero Communications",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/jr-firmware-test-engineer-at-celero-communications-4492993245",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492993245",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4486762256",
-    "titulo": "Paid Media Specialist | Google Ads & Meta Ads",
-    "empresa": "SCARABELLI | Executive Search",
-    "ubicacion": "Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/paid-media-specialist-google-ads-meta-ads-at-scarabelli-executive-search-4486762256",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4486762256",
-    "motivos_descarte": [
-      "google_ads: «google ads»",
-      "ubicacion fuera de zona: «Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492929298",
-    "titulo": "Proyectista de Procesos",
-    "empresa": "OILFIELD PRODUCTION SERVICES SRL",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/proyectista-de-procesos-at-oilfield-production-services-srl-4492929298",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492929298",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492961446",
-    "titulo": "Coordinador de Proyectos de Ingeniería",
-    "empresa": "Main Clue",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/coordinador-de-proyectos-de-ingenier%C3%ADa-at-main-clue-4492961446",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492961446",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492592655",
-    "titulo": "Operador de atención al cliente",
-    "empresa": "Banco Roela",
-    "ubicacion": "Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-atenci%C3%B3n-al-cliente-at-banco-roela-s-a-4492592655",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4492592655",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493219505",
-    "titulo": "Supervisor de Telemetría",
-    "empresa": "HumanArt+",
-    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-telemetr%C3%ADa-at-humanart%2B-4493219505",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4493219505",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491945725",
-    "titulo": "Operador Red Comercial",
-    "empresa": "SV Matesur",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-red-comercial-at-sv-matesur-4491945725",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491945725",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491649460",
-    "titulo": "Responsable Técnico de Planta Granelera",
-    "empresa": "YPF SA",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/responsable-t%C3%A9cnico-de-planta-granelera-at-ypf-4491649460",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491649460",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4485250619",
-    "titulo": "Tecnico III power gen",
-    "empresa": "Aggreko",
-    "ubicacion": "Río Cuarto, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/tecnico-iii-power-gen-at-aggreko-4485250619",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4485250619",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491942718",
-    "titulo": "Ingeniero de Estudios Eléctricos.",
-    "empresa": "TRANSENER",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-20T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/ingeniero-de-estudios-el%C3%A9ctricos-at-transener-4491942718",
-    "descripcion": null,
-    "capturado": "2026-11-21T11:31:29.953386",
-    "id": "linkedin:4491942718",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
     ]
   }
 ]
