@@ -1,6 +1,57 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4496405544",
+    "titulo": "Gerente de granja",
+    "empresa": "Consulterra S.A.",
+    "ubicacion": "Rosario de la Frontera, Salta, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-06T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-de-granja-4496405544",
+    "descripcion": null,
+    "capturado": "2026-12-06T18:56:39.656110",
+    "id": "linkedin:4496405544",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario de la Frontera, Salta, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4454685187",
+    "titulo": "Drilling Solutions Engineer",
+    "empresa": "NOV",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-06T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/drilling-solutions-engineer-at-nov-4454685187",
+    "descripcion": null,
+    "capturado": "2026-12-06T18:56:39.656110",
+    "id": "linkedin:4454685187",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498838693",
+    "titulo": "Graduate/Trainee",
+    "empresa": "TÜV Rheinland Group",
+    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-05T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/graduate-trainee-at-t%C3%BCv-rheinland-group-4498838693",
+    "descripcion": null,
+    "capturado": "2026-12-06T18:56:39.656110",
+    "id": "linkedin:4498838693",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4497717307",
     "titulo": "PR Specialist",
     "empresa": "Formulated Automation",
@@ -2536,74 +2587,6 @@
     "id": "linkedin:4401609410",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492874439",
-    "titulo": "Cajero/a - Sucursal Virasoro-Corrientes",
-    "empresa": "GRUPO CETROGAR",
-    "ubicacion": "Gobernador Agrónomo Valentín Virasoro, Corrientes, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-21T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/cajero-a-sucursal-virasoro-corrientes-at-grupo-cetrogar-4492874439",
-    "descripcion": null,
-    "capturado": "2026-11-22T11:30:33.138272",
-    "id": "linkedin:4492874439",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Gobernador Agrónomo Valentín Virasoro, Corrientes, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4449020789",
-    "titulo": "Operario/a de Laboratorio - Planta Capdeville",
-    "empresa": "Holcim Argentina",
-    "ubicacion": "Mendoza, Mendoza, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-21T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operario-a-de-laboratorio-planta-capdeville-at-holcim-argentina-4449020789",
-    "descripcion": null,
-    "capturado": "2026-11-22T11:30:33.138272",
-    "id": "linkedin:4449020789",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4343952434",
-    "titulo": "Banco de Talentos - Región NOA (Tucumán, Salta y Jujuy)",
-    "empresa": "Scania Argentina",
-    "ubicacion": "Banda del Río Salí, Tucumán, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-21T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/banco-de-talentos-regi%C3%B3n-noa-tucum%C3%A1n-salta-y-jujuy-at-scania-argentina-4343952434",
-    "descripcion": null,
-    "capturado": "2026-11-22T11:30:33.138272",
-    "id": "linkedin:4343952434",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Banda del Río Salí, Tucumán, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4450617100",
-    "titulo": "Operario/a Mantenimiento Mecánico - Planta Capdeville (Mendoza)",
-    "empresa": "Holcim Argentina",
-    "ubicacion": "Mendoza, Mendoza, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-21T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operario-a-mantenimiento-mec%C3%A1nico-planta-capdeville-mendoza-at-holcim-argentina-4450617100",
-    "descripcion": null,
-    "capturado": "2026-11-22T11:30:33.138272",
-    "id": "linkedin:4450617100",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
     ]
   }
 ]
