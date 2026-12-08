@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-06T18:56:39.656110",
+  "inicio": "2026-12-08T00:06:06.337090",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -26,35 +26,13 @@
   ],
   "portales": {
     "bumeran": {
-      "estado": "error",
+      "estado": "ok",
       "encontrados": 0,
-      "errores": [
-        "periodista deportivo: HTTP 403",
-        "cronista: HTTP 403",
-        "redactor: HTTP 403",
-        "operador de sonido: HTTP 403",
-        "comunicador: HTTP 403",
-        "periodista: HTTP 403",
-        "productor periodístico: HTTP 403",
-        "editor web: HTTP 403",
-        "cobertura: HTTP 403",
-        "fútbol: HTTP 403",
-        "operador de audio: HTTP 403",
-        "Operador de consola: HTTP 403",
-        "Operador de estudio: HTTP 403",
-        "Operador de radio: HTTP 403",
-        "Productor radial: HTTP 403",
-        "Operador de aire: HTTP 403",
-        "Operador técnico: HTTP 403",
-        "Técnico de sonido: HTTP 403",
-        "Sonidista: HTTP 403",
-        "Productor de transmisiones deportivas: HTTP 403",
-        "Transmisiones deportivas: HTTP 403"
-      ]
+      "errores": []
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 61,
+      "encontrados": 46,
       "errores": []
     },
     "weremoto": {
@@ -86,14 +64,11 @@
     },
     "linkedin": {
       "estado": "parcial",
-      "encontrados": 105,
+      "encontrados": 148,
       "errores": [
-        "cobertura: HTTP 429",
-        "operador de audio: HTTP 429",
-        "Operador de consola: HTTP 429",
-        "Productor radial: HTTP 429",
-        "Operador técnico: HTTP 429",
-        "Sonidista: HTTP 429"
+        "periodista: HTTP 429",
+        "editor web: HTTP 429",
+        "Técnico de sonido: HTTP 429"
       ]
     },
     "indeed": {
@@ -124,8 +99,8 @@
       ]
     }
   },
-  "fin": "2026-12-06T19:12:33.917626",
-  "nuevos_totales": 24,
-  "publicados": 21,
-  "descartados": 3
+  "fin": "2026-12-08T00:15:16.998876",
+  "nuevos_totales": 82,
+  "publicados": 73,
+  "descartados": 9
 }
