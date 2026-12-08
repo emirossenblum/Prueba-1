@@ -1,5 +1,91 @@
 [
   {
+    "portal": "bumeran",
+    "portal_id": "2194769",
+    "titulo": "Redactor Publicitario Part Time",
+    "empresa": "Empresa Confidencial ",
+    "ubicacion": "Córdoba, Córdoba",
+    "modalidad": "presencial",
+    "salario": null,
+    "fecha_publicacion": "2026-12-08T05:02:24",
+    "url": "https://www.bumeran.com.ar/empleos/redactor-publicitario-part-time-empresa-confidencial-2194769.html",
+    "descripcion": "Buscamos Redactor Creativo Part Time. Sus principales responsabilidades serán: -Redacción de copies creativos, guiones para reels/videos y bajadas de campaña alineadas a cada marca. -Propuesta de ideas, conceptos creativos y ángulos de contenido siguiendo tendencias en redes. -Participación en el armado y cumplimiento de plannings mensuales, trabajando en conjunto con diseño, edición y coordinación. Requisitos: -Experiencia comprobable en redacción creativa, publicidad o generación de contenido (presentar portfolio, muestras de trabajos realizados). -Buena redacción, ortografía impecable. -Perfil resolutivo, creativo, proactivo y con buena predisposición para el trabajo en equipo. Ofrecemos: -Modalidad: presencial en nuestras oficinas (zona centro) + 1 día de home office. -Gran clima de trabajo, proyectos variados y espacio para proponer ideas. -Posibilidades de crecimiento a la par de la agencia. Salario a definir pero será más de $ 6 0 0 0 0 0",
+    "capturado": "2026-12-08T22:07:36.028136",
+    "id": "bumeran:2194769",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496470385",
+    "titulo": "Detallista de Autos",
+    "empresa": "Bonham Car Detailing",
+    "ubicacion": "Plottier, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-08T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/detallista-de-autos-4496470385",
+    "descripcion": null,
+    "capturado": "2026-12-08T22:07:36.028136",
+    "id": "linkedin:4496470385",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Plottier, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500041148",
+    "titulo": "Especialista en Marketing - Prospección B2B",
+    "empresa": "America Digital",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-08T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/especialista-en-marketing-prospecci%C3%B3n-b2b-at-ai-world-conference-4500041148",
+    "descripcion": null,
+    "capturado": "2026-12-08T22:07:36.028136",
+    "id": "linkedin:4500041148",
+    "motivos_descarte": [
+      "ventas: «prospeccion»",
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500000316",
+    "titulo": "Chef ejecutivo",
+    "empresa": "FELMOR GROUP S.A.S.",
+    "ubicacion": "San Miguel de Tucumán, Tucumán, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-08T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/chef-ejecutivo-at-felmor-group-s-a-s-4500000316",
+    "descripcion": null,
+    "capturado": "2026-12-08T22:07:36.028136",
+    "id": "linkedin:4500000316",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Miguel de Tucumán, Tucumán, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497465820",
+    "titulo": "Senior Bookkeeper",
+    "empresa": "Solvo Global",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-08T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/senior-bookkeeper-at-solvo-global-4497465820",
+    "descripcion": null,
+    "capturado": "2026-12-08T22:07:36.028136",
+    "id": "linkedin:4497465820",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
     "portal": "computrabajo",
     "portal_id": "0BF100BB92315EA561373E686DCF3405",
     "titulo": "Operario de Deposito Centro de Distribución Salta Cobertura de vacaciones",
@@ -2349,261 +2435,6 @@
     "id": "linkedin:4494380307",
     "motivos_descarte": [
       "ubicacion fuera de zona: «La Plata, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4486424644",
-    "titulo": "Inbound Sales Consultant",
-    "empresa": "MoveSmart Rentals",
-    "ubicacion": "Córdoba y alrededores, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inbound-sales-consultant-at-movesmart-rentals-4486424644",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4486424644",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492622023",
-    "titulo": "COORDINADOR DE TERMINACIÓN Y NOYERIA",
-    "empresa": "Sanchez y Piccioni S.A.",
-    "ubicacion": "Almafuerte, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/coordinador-de-terminaci%C3%B3n-y-noyeria-at-sanchez-y-piccioni-s-a-4492622023",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4492622023",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Almafuerte, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4490175544",
-    "titulo": "CM & Content Creator (Freelance)",
-    "empresa": "Fusion Consultora",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/cm-content-creator-freelance-at-fusion-consultora-4490175544",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4490175544",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494305789",
-    "titulo": "VENDEDOR TELEFONICO CON EXPERIENCIA",
-    "empresa": "Voicenter S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-telefonico-con-experiencia-at-voicenter-s-a-4494305789",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4494305789",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492657986",
-    "titulo": "Spanish to English Medical Interpreter",
-    "empresa": "AI Talent Hope",
-    "ubicacion": "Córdoba y alrededores, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/spanish-to-english-medical-interpreter-at-ai-talent-hope-4492657986",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4492657986",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493952821",
-    "titulo": "Buscamos Operadores de Equipo Pesado en Argentina para ser capacitados en nuestras operaciones alrededor del mundo!",
-    "empresa": "First Quantum Minerals",
-    "ubicacion": "Salta, Salta, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/buscamos-operadores-de-equipo-pesado-en-argentina-para-ser-capacitados-en-nuestras-operaciones-alrededor-del-mundo%21-at-first-quantum-minerals-4493952821",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4493952821",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Salta, Salta, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494113766",
-    "titulo": "Técnico eléctrico",
-    "empresa": "STIB Ingeniería de Aplicación",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-el%C3%A9ctrico-at-stib-ingenier%C3%ADa-de-aplicaci%C3%B3n-4494113766",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4494113766",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492610232",
-    "titulo": "Traductor (chinese spanish)",
-    "empresa": "sucon construction",
-    "ubicacion": "Fiambala, Catamarca, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/traductor-chinese-spanish-at-sucon-construction-4492610232",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4492610232",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Fiambala, Catamarca, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492659274",
-    "titulo": "ESTAMOS BUSCANDO ENCUESTADORAS  DE CALL CENTER. MUJERES DE 20 A 50 AÑOS. DE 15 A 20 HS",
-    "empresa": "CM Consulting",
-    "ubicacion": "Mendoza y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/estamos-buscando-encuestadoras-de-call-center-mujeres-de-20-a-50-a%C3%B1os-de-15-a-20-hs%0A%E2%80%8B-at-cm-consulting-4492659274",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4492659274",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493667521",
-    "titulo": "Instrumentation & Control Designer / Proyectista de Instrumentación y Control",
-    "empresa": "Bechtel Corporation",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/instrumentation-control-designer-proyectista-de-instrumentaci%C3%B3n-y-control-at-bechtel-corporation-4493667521",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4493667521",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493677148",
-    "titulo": "Control Systems & Instrumentation Engineer / Ingeniero/a de Instrumentación y Control",
-    "empresa": "Bechtel Corporation",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/control-systems-instrumentation-engineer-ingeniero-a-de-instrumentaci%C3%B3n-y-control-at-bechtel-corporation-4493677148",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4493677148",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494018013",
-    "titulo": "Soporte de Infraestructura - CCTV (Añelo/Plaza Huincul)",
-    "empresa": "Stefanini LATAM",
-    "ubicacion": "Añelo, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/soporte-de-infraestructura-cctv-a%C3%B1elo-plaza-huincul-at-stefanini-latam-4494018013",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4494018013",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Añelo, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494007627",
-    "titulo": "Especialista N2 en Soporte de Infraestructura",
-    "empresa": "Stefanini LATAM",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/especialista-n2-en-soporte-de-infraestructura-at-stefanini-latam-4494007627",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4494007627",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493637814",
-    "titulo": "Tuyển giáo viên và nhân viên tiếng Nhật",
-    "empresa": "Du học Nhật Bản Thanh Giang",
-    "ubicacion": "Cutral Có, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/tuy%E1%BB%83n-gi%C3%A1o-vi%C3%AAn-v%C3%A0-nh%C3%A2n-vi%C3%AAn-ti%E1%BA%BFng-nh%E1%BA%ADt-at-du-h%E1%BB%8Dc-nh%E1%BA%ADt-b%E1%BA%A3n-thanh-giang-4493637814",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4493637814",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Cutral Có, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494090044",
-    "titulo": "Woonbegeleider ouderen lg/vb",
-    "empresa": "Middin",
-    "ubicacion": "Posadas, Misiones, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-23T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/woonbegeleider-ouderen-lg-vb-at-middin-4494090044",
-    "descripcion": null,
-    "capturado": "2026-11-24T11:43:46.602831",
-    "id": "linkedin:4494090044",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Posadas, Misiones, Argentina»"
     ]
   }
 ]
