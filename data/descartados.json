@@ -1,5 +1,227 @@
 [
   {
+    "portal": "linkedin",
+    "portal_id": "4500622118",
+    "titulo": "Sanitarista",
+    "empresa": "Grupo Pose",
+    "ubicacion": "San Miguel de Tucumán, Tucumán, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-10T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sanitarista-at-grupo-pose-4500622118",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4500622118",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Miguel de Tucumán, Tucumán, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499626835",
+    "titulo": "Supervisor de Analítica y Automatización",
+    "empresa": "Claro Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-10T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-anal%C3%ADtica-y-automatizaci%C3%B3n-at-claro-argentina-4499626835",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4499626835",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "bumeran",
+    "portal_id": "1118693592",
+    "titulo": "ASESORES COMERCIALES DE COBERTURAS MEDICAS",
+    "empresa": null,
+    "ubicacion": "Capital Federal, Buenos Aires",
+    "modalidad": "presencial",
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T14:27:44",
+    "url": "https://www.bumeran.com.ar/empleos/asesores-comerciales-de-coberturas-medicas-1118693592.html",
+    "descripcion": "Únite a nuestro equipo! Buscamos Asesores comerciales/ Vendedores de Coberturas Médicas Descripción: Estamos buscando profesionales apasionados y motivados para unirse a nuestro equipo de Asesores /Vendedores de Coberturas Médicas. Como Vendedor, te encargarás de promocionar y vender nuestras coberturas médicas a clientes individuales y empresas, asegurando que reciban la mejor atención y servicio. Responsabilidades: - Promocionar y vender coberturas médicas a clientes individuales y empresas. - Identificar necesidades y ofrecer soluciones personalizadas. - Trabajar en estrecha colaboración con nuestro equipo de marketing y soporte. - Mantener actualizados tus conocimientos sobre nuestros productos y servicios. Requisitos: - Experiencia previa en ventas o asesoramiento en el sector de la salud - Conocimientos sobre coberturas médicas y soluciones de salud. - Excelentes habilidades de comunicación y relación con clientes. - Capacidad para trabajar en equipo y bajo presión. Ofrecemos: - La mejor Comisión competitiva sobre ventas. - Oportunidad de crecimiento y desarrollo profesional. - Entorno de trabajo dinámico y colaborativo. - Soporte y capacitación continua.¿Cómo postular? Si estás interesado en esta oportunidad, por favor envía tu currículum Estamos ansiosos por conocer a nuestro próximo Asedor Comercial /Vendedor! ¡No te pierdas esta oportunidad de unirte a nuestro equipo y hacer la diferencia!",
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "bumeran:1118693592",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498302471",
+    "titulo": "Lider de Branding",
+    "empresa": "Randstad Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/lider-de-branding%09-at-randstad-argentina-4498302471",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4498302471",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497981688",
+    "titulo": "Jefe Zonal de Ventas",
+    "empresa": "Grupo Corven",
+    "ubicacion": "La Reja, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/jefe-zonal-de-ventas-at-grupo-corven-4497981688",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4497981688",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4491507928",
+    "titulo": "Lider de Servicio Técnico",
+    "empresa": "Hi Next",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/lider-de-servicio-t%C3%A9cnico-at-hi-next-4491507928",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4491507928",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498307340",
+    "titulo": "Ejecutivo de Ventas Seguros - Zona Rosario y aledañas",
+    "empresa": "National Brokers",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-seguros-zona-rosario-y-aleda%C3%B1as-at-national-brokers-4498307340",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4498307340",
+    "motivos_descarte": [
+      "ventas: «ventas»",
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499626636",
+    "titulo": "Sr. Brand Designer",
+    "empresa": "Techunting",
+    "ubicacion": "Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sr-brand-designer-at-techunting-4499626636",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4499626636",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500264645",
+    "titulo": "OFICIAL DE EXPERIENCIA (Eventual) - CENTRO MÉDICO VITUS",
+    "empresa": "SanCor Salud Grupo de Medicina Privada",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/oficial-de-experiencia-eventual-centro-m%C3%A9dico-vitus-at-sancor-salud-grupo-de-medicina-privada-4500264645",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4500264645",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498303527",
+    "titulo": "Tecnico Instalador Microondas",
+    "empresa": "CYAC Tech Partner",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/tecnico-instalador-microondas-at-cyac-tech-partner-4498303527",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4498303527",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4491419028",
+    "titulo": "AR - Veladero Mecánico multifunción Mina - Operador de Grúas",
+    "empresa": "Barrick Gold Corporation",
+    "ubicacion": "Villa Mercedes, San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ar-veladero-mec%C3%A1nico-multifunci%C3%B3n-mina-operador-de-gr%C3%BAas-at-barrick-mining-corporation-4491419028",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4491419028",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Villa Mercedes, San Juan, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498320996",
+    "titulo": "Operador Mecánico Logística PAG (Planta de Aceites Gral. Deheza)",
+    "empresa": "Aceitera General Deheza SA",
+    "ubicacion": "General Deheza, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-mec%C3%A1nico-log%C3%ADstica-pag-planta-de-aceites-gral-deheza-at-aceitera-general-deheza-sa-4498320996",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4498320996",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «General Deheza, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499611455",
+    "titulo": "Gerente general",
+    "empresa": "Yakú Chile",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-09T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-general-at-yak%C3%BA-chile-4499611455",
+    "descripcion": null,
+    "capturado": "2026-12-10T01:09:40.401037",
+    "id": "linkedin:4499611455",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
     "portal": "bumeran",
     "portal_id": "2194769",
     "titulo": "Redactor Publicitario Part Time",
@@ -2212,229 +2434,6 @@
     "id": "linkedin:4493419436",
     "motivos_descarte": [
       "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493051444",
-    "titulo": "Asistente de marketing",
-    "empresa": "GRUPO GIAMA",
-    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-25T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asistente-de-marketing-at-grupo-giama-4493051444",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4493051444",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4492308656",
-    "titulo": "Creador de Contenidos & social media para Redes Sociales",
-    "empresa": "Flomar Pescados y Mariscos",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-25T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/creador-de-contenidos-social-media-para-redes-sociales-at-flomar-pescados-y-mariscos-4492308656",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4492308656",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494903305",
-    "titulo": "CSR for offshore Geophysical and Geotechnical",
-    "empresa": "IOTA GROUP",
-    "ubicacion": "Río Grande, Provincia de Tierra del Fuego, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-25T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/csr-for-offshore-geophysical-and-geotechnical-at-iota-group-4494903305",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494903305",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Río Grande, Provincia de Tierra del Fuego, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493408418",
-    "titulo": "Spanish Medical Interpreter",
-    "empresa": "AI Talent Hope",
-    "ubicacion": "Córdoba y alrededores, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-25T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/spanish-medical-interpreter-at-ai-talent-hope-4493408418",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4493408418",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493003791",
-    "titulo": "Especialista técnico",
-    "empresa": "estudio de Agrimensura Locatelli",
-    "ubicacion": "Avellaneda, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-25T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/especialista-t%C3%A9cnico-4493003791",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4493003791",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Avellaneda, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "3D68961A617F3B8261373E686DCF3405",
-    "titulo": "Técnico de Mantenimiento Gral (Cobertura de Vacaciones)",
-    "empresa": "Limpiolux S.A.",
-    "ubicacion": "Bahía Blanca, Buenos Aires",
-    "modalidad": null,
-    "salario": "$ 1.200.000",
-    "fecha_publicacion": "2026-11-24T13:45:25",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-mantenimiento-gral-cobertura-de-vacaciones-bahia-blanca-en-bahia-blanca-3D68961A617F3B8261373E686DCF3405",
-    "descripcion": "Descripción: Sumate a nuestro equipo como Técnico de Mantenimiento. Buscamos perfiles resolutivos con buena base en arreglos edilicios para brindar soporte en las sedes de importantes clientes. Para cobertura de vacaciones. Tareas principales: -Mantenimiento edilicio general. -Realizar mantenimiento preventivo y correctivo en instalaciones eléctricas de media y baja tensión, tableros generales y seccionales. -Ejecutar mantenimiento preventivo y correctivo de equipos de aire acondicionado -Ejecutar rondas de inspección general en las instalaciones del cliente para detectar desvíos y dar soporte operativo a los técnicos especialistas. Requisitos: Conocimientos sólidos en electricidad/refrigeración/AA y mantenimiento general. Título secundario completo de preferencia técnico. Disponibilidad para trabajar en Bahía Blanca de lunes a viernes (8 a 17 hs) y sábados (8 a 12 hs). Disponibilidad para moverse entre clientes Te ofrecemos: Contratación directa, ropa de trabajo, herramientas y el respaldo de una empresa en constante crecimiento.-Requerimientos- Educación mínima: Secundaria 2 años de experiencia Conocimientos: Inspección, Instalaciones eléctricas, Mantenimiento correctivo, Mantenimiento preventivo Palabras clave: tecnologo, tecnico, tech, technician, technology, tecnologia, technologist, maintenance, conservacion, conservation, mantenimiento, tourism, viaje, travel, vacaciones, holidays, turistico, tourist, turismo",
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "computrabajo:3D68961A617F3B8261373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Buenos Aires»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493051172",
-    "titulo": "Analista de Seguridad e Higiene-NQN-MDZ",
-    "empresa": "COTO",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-seguridad-e-higiene-nqn-mdz-at-coto-4493051172",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4493051172",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494157370",
-    "titulo": "Asesor/a de Ventas Seguros de Vida, Retiro e Inversión - Río Cuarto",
-    "empresa": "Grupo Sancor Seguros",
-    "ubicacion": "Córdoba y alrededores, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-a-de-ventas-seguros-de-vida-retiro-e-inversi%C3%B3n-r%C3%ADo-cuarto-at-grupo-sancor-seguros-4494157370",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494157370",
-    "motivos_descarte": [
-      "ventas: «ventas»",
-      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494406112",
-    "titulo": "Supervisor/a Técnico/a - Geocycle (Cordoba)",
-    "empresa": "Holcim Argentina",
-    "ubicacion": "Malagueño, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/supervisor-a-t%C3%A9cnico-a-geocycle-cordoba-at-holcim-argentina-4494406112",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494406112",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Malagueño, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494141110",
-    "titulo": "Operador/a de Ventas Telefónicas Bancario",
-    "empresa": "LinkSolution",
-    "ubicacion": "Noroeste, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-a-de-ventas-telef%C3%B3nicas-bancario-at-linksolution-4494141110",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494141110",
-    "motivos_descarte": [
-      "ventas: «ventas»",
-      "ubicacion fuera de zona: «Noroeste, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494133429",
-    "titulo": "Operador de ventas Telefonicas Trading Financiero",
-    "empresa": "LinkSolution",
-    "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-ventas-telefonicas-trading-financiero-at-linksolution-4494133429",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494133429",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493053418",
-    "titulo": "Sales Development Representative Bilingüe (Part-time)",
-    "empresa": "Solvo Global Careers",
-    "ubicacion": "Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/sales-development-representative-biling%C3%BCe-part-time-at-solvo-global-careers-4493053418",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4493053418",
-    "motivos_descarte": [
-      "ingles_alto: «bilingue»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494380307",
-    "titulo": "Asesor Comercial de Seguros",
-    "empresa": "Rehire",
-    "ubicacion": "La Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-24T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-de-seguros-at-rehire-4494380307",
-    "descripcion": null,
-    "capturado": "2026-11-25T11:45:18.198095",
-    "id": "linkedin:4494380307",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «La Plata, Provincia de Buenos Aires, Argentina»"
     ]
   }
 ]
