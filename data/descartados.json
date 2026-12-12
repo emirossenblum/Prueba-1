@@ -1,6 +1,363 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4499140393",
+    "titulo": "Director Agropecuario",
+    "empresa": "AGRARUM",
+    "ubicacion": "Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-12T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/director-agropecuario-at-agrarum-4499140393",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499140393",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "00F88BE464F9F15C61373E686DCF3405",
+    "titulo": "Supervisor/a de ventas – call center de coberturas de salud",
+    "empresa": "Mkt call center",
+    "ubicacion": "San Miguel, Buenos Aires-GBA",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T23:48:49",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisora-de-ventas-call-center-de-coberturas-de-salud-san-miguel-gba-norte-en-san-miguel-00F88BE464F9F15C61373E686DCF3405",
+    "descripcion": "Quiénes somos. Somos el grupo detrás de MKT Call Center, en San Miguel: diez años afiliando personas a una obra social nacional, con un equipo grande y una operación que funciona todos los días. Ahora lanzamos Optar Salud, una marca propia que vende tres coberturas (una obra social nacional y dos prepagas) por WhatsApp y teléfono, con una IA propia que le dice a cada persona cuál le conviene según su situación y su zona. El puesto: Vas a dirigir el call de Optar desde el día uno, arrancás en enero con un equipo chico y lo hacés crecer. Reportás directo al dueño. Tu trabajo: que cada operadora cierre, que cada ficha salga completa y sin errores, y que el objetivo de la semana se cumpla. Qué buscamos. Que hayas dirigido ventas de obra social, prepaga o seguros por canales digitales, con un equipo a cargo. Que sepas de memoria cuánto vendía cada persona de tu equipo. Que te guste armar desde cero. Qué ofrecemos. Sueldo fijo por encima del mercado, variable sobre lo que vende tu equipo sin tope, lunes a viernes presencial en San Miguel, y participación real en un negocio que recién nace con el respaldo de uno que ya funciona. Cómo es el proceso. Entrevista con el dueño la semana que viene. Los perfiles que avancen hacen dos semanas pagas de prueba en enero, con leads reales y una operadora a cargo. Se contrata por resultado.-Requerimientos- Educación mínima: Secundaria 5 años de experiencia Edad: entre 25 y 35 años Palabras clave: residente, encargado, supervisor, subgerente, responsable, coordinador, gestor, capitan, cambaceo, sales, callcenter, teleoperador, telefonista, telephonist, telefonico, health, salut",
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "computrabajo:00F88BE464F9F15C61373E686DCF3405",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "FF6FE2053BDDB28D61373E686DCF3405",
+    "titulo": "Operador  de mantenimiento",
+    "empresa": "PERTRAK",
+    "ubicacion": "Córdoba, Córdoba",
+    "modalidad": null,
+    "salario": "$ 10.000",
+    "fecha_publicacion": "2026-12-11T12:49:35",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-mantenimiento-turno-rotativos-industria-rubro-autopartista-en-cordoba-FF6FE2053BDDB28D61373E686DCF3405",
+    "descripcion": "¢ Receptar los pedidos del supervisor para su posterior ejecución y acordar el material que se va a necesitar para realizar esa tarea ¢ Cargar en el sistema O.T. o completar las que están en el sistema con la tarea realizada y el tiempo que demandó ¢ Modificar y mantener los dispositivos de áreas de ingeniería ¢ Fabricar facilidades para el área de producción ¢ Realizar el mantenimiento preventivo y correctivo de todos los guinches móviles ¢ Re trabajar piezas que están observadas ¢ Ejecutar tareas de herrería, soldadura y mantenimiento en general en toda la empresa y predio (Central Plaza) ¢ Montar bandejas, extensiones de líneas de agua, aire y cableado y fabricación de ménsulas para dichas instalaciones ¢ Hacer pruebas y simulacro de red contra incendios y cartelería ¢ Brindar asistencia al mecánico y electricista de máquinas cuando lo requiera ¢ Observar y cumplir con políticas, procedimientos y normas inherentes a la posición. Sec completo: especialidad: Técnico electromecánico, mecánico o afín. Ofrecemos: medicina prepaga, comedor en planta, entre otros. -Requerimientos- Educación mínima: Secundaria 1 año de experiencia Conocimientos: Tolerancia a la presión, Trabajo en equipo, Trabajo en alturas Palabras clave: operator, operario, operator, maintenance, conservacion, conservation, mantenimiento, industry, industrial, industria",
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "computrabajo:FF6FE2053BDDB28D61373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501533024",
+    "titulo": "Analista Semi Senior de Reclutamiento y Selección",
+    "empresa": "Main Clue",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-semi-senior-de-reclutamiento-y-selecci%C3%B3n-at-main-clue-4501533024",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4501533024",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500514150",
+    "titulo": "Gerente General Hotel Spa",
+    "empresa": "Yakú Chile",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-general-hotel-spa-at-yak%C3%BA-chile-4500514150",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500514150",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499192905",
+    "titulo": "𝐄𝐣𝐞𝐜𝐮𝐭𝐢𝐯𝐨 𝐂𝐨𝐦𝐞𝐫𝐜𝐢𝐚𝐥 / 𝐀𝐬𝐞𝐬𝐨𝐫 𝐝𝐞 𝐍𝐞𝐠𝐨𝐜𝐢𝐨𝐬 𝐈𝐧𝐦𝐨𝐛𝐢𝐥𝐢𝐚𝐫𝐢𝐨𝐬",
+    "empresa": "REMAX Jardín",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/%F0%9D%90%84%F0%9D%90%A3%F0%9D%90%9E%F0%9D%90%9C%F0%9D%90%AE%F0%9D%90%AD%F0%9D%90%A2%F0%9D%90%AF%F0%9D%90%A8-%F0%9D%90%82%F0%9D%90%A8%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%9C%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5-%F0%9D%90%80%F0%9D%90%AC%F0%9D%90%9E%F0%9D%90%AC%F0%9D%90%A8%F0%9D%90%AB-%F0%9D%90%9D%F0%9D%90%9E-%F0%9D%90%8D%F0%9D%90%9E%F0%9D%90%A0%F0%9D%90%A8%F0%9D%90%9C%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-%F0%9D%90%88%F0%9D%90%A7%F0%9D%90%A6%F0%9D%90%A8%F0%9D%90%9B%F0%9D%90%A2%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%AC-at-remax-jard%C3%ADn-4499192905",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499192905",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499797394",
+    "titulo": "SEO & AI Content Manager (Full-time)",
+    "empresa": "Formulated Automation",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/seo-ai-content-manager-full-time-at-formulated-automation-4499797394",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499797394",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499506356",
+    "titulo": "Embajador/a de marca",
+    "empresa": "Equipo Vallejo",
+    "ubicacion": "San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/embajador-a-de-marca-at-equipo-vallejo-4499506356",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499506356",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Juan, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500144003",
+    "titulo": "Vendedor/a Rio Cuarto, Cordoba",
+    "empresa": "GRUPO CETROGAR",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-rio-cuarto-cordoba-at-grupo-cetrogar-4500144003",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500144003",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500124838",
+    "titulo": "Vendedor/a Jesus Maria, Córdoba",
+    "empresa": "GRUPO CETROGAR",
+    "ubicacion": "Jesús María, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-jesus-maria-c%C3%B3rdoba-at-grupo-cetrogar-4500124838",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500124838",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Jesús María, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500153618",
+    "titulo": "Analista de Fraude y Riesgo",
+    "empresa": "S-Interio Limited",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-fraude-y-riesgo-at-s-interio-limited-4500153618",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500153618",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499173990",
+    "titulo": "Emprendedor",
+    "empresa": "REMAX MODO",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/emprendedor-at-remax-modo-4499173990",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499173990",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501534649",
+    "titulo": "Construction Engineer / Ingeniero/a de Construcción",
+    "empresa": "Bechtel Corporation",
+    "ubicacion": "San Juan, San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/construction-engineer-ingeniero-a-de-construcci%C3%B3n-at-bechtel-corporation-4501534649",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4501534649",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4476338977",
+    "titulo": "Coordinador H&S - Planta Quimexur",
+    "empresa": "Holcim Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/coordinador-h-s-planta-quimexur-at-holcim-argentina-4476338977",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4476338977",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499178506",
+    "titulo": "Pasante - Estudiante de Ingeniería Civil",
+    "empresa": "ZETA Ingeniería",
+    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/pasante-estudiante-de-ingenier%C3%ADa-civil-at-zeta-ingenier%C3%ADa-4499178506",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4499178506",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501354367",
+    "titulo": "Auxiliar de Oficina Técnica",
+    "empresa": "IEB Construcciones S.A.",
+    "ubicacion": "Concepción, Tucumán, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/auxiliar-de-oficina-t%C3%A9cnica-at-ieb-construcciones-s-a-4501354367",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4501354367",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Concepción, Tucumán, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500170303",
+    "titulo": "Senior Consultant, Structural Engineering",
+    "empresa": "WSP in Canada",
+    "ubicacion": "San Juan, San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/senior-consultant-structural-engineering-at-wsp-in-canada-4500170303",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500170303",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500509532",
+    "titulo": "Emergency Communications Specialist I Basic (911 Dispatcher) – Open until 1/1/27",
+    "empresa": "New Mexico Association of Counties",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/emergency-communications-specialist-i-basic-911-dispatcher-%E2%80%93-open-until-1-1-27-at-new-mexico-association-of-counties-4500509532",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500509532",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500510469",
+    "titulo": "Utility Systems Operator I – Open until 12/28/26",
+    "empresa": "New Mexico Association of Counties",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/utility-systems-operator-i-%E2%80%93-open-until-12-28-26-at-new-mexico-association-of-counties-4500510469",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4500510469",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501378997",
+    "titulo": "(Fluent English & Spanish) Customer Support Consultant, fintech (remote)",
+    "empresa": "SupportYourApp",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/fluent-english-spanish-customer-support-consultant-fintech-remote-at-supportyourapp-4501378997",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4501378997",
+    "motivos_descarte": [
+      "ingles_alto: «fluent english»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4498764612",
+    "titulo": "Operador Comercial",
+    "empresa": "Finanpass SA",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-11T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-comercial-at-finanpass-sa-4498764612",
+    "descripcion": null,
+    "capturado": "2026-12-12T03:48:40.827966",
+    "id": "linkedin:4498764612",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4501091160",
     "titulo": "Comercial administrativo",
     "empresa": "Neumáticos Corral",
@@ -2468,227 +2825,6 @@
     "id": "linkedin:4495317041",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Piñero, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493818791",
-    "titulo": "Talent Scout LATAM – Mercado Local",
-    "empresa": "Casinoso",
-    "ubicacion": "La Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-27T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/talent-scout-latam-%E2%80%93-mercado-local-at-casinoso-4493818791",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493818791",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «La Plata, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493807520",
-    "titulo": "Auxiliar",
-    "empresa": "Comercio",
-    "ubicacion": "Ushuaia, Provincia de Tierra del Fuego, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-27T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/auxiliar-4493807520",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493807520",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Ushuaia, Provincia de Tierra del Fuego, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493825603",
-    "titulo": "Vendedor",
-    "empresa": "Prosegur Activa Alarmes S.A.",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-27T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-at-prosegur-activa-alarmes-s-a-4493825603",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493825603",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493866053",
-    "titulo": "Planificador / Controller de Proyectos",
-    "empresa": "Chediack",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/planificador-controller-de-proyectos-at-chediack-4493866053",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493866053",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493858305",
-    "titulo": "Inspector/a de soldadura Nivel II",
-    "empresa": "Clusterciar",
-    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-a-de-soldadura-nivel-ii-at-clusterciar-4493858305",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493858305",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493857152",
-    "titulo": "Ingeniero de Procesos",
-    "empresa": "Intertek Latinoamérica",
-    "ubicacion": "Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/ingeniero-de-procesos-at-intertek-latinoam%C3%A9rica-caribbean-4493857152",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493857152",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495573641",
-    "titulo": "Residential Architectural Drafter (Chief Architect)",
-    "empresa": "Sebring Design Build",
-    "ubicacion": "La Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/residential-architectural-drafter-chief-architect-at-sebring-design-build-4495573641",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4495573641",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «La Plata, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4485826556",
-    "titulo": "Especialista en campañas - Paid Media (Performance)",
-    "empresa": "Proyecto Beta",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/especialista-en-campa%C3%B1as-paid-media-performance-at-proyecto-beta-4485826556",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4485826556",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495550393",
-    "titulo": "O&M Technical",
-    "empresa": "Millicom (Tigo)",
-    "ubicacion": "Funes, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/o-m-technical-at-millicom-tigo-4495550393",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4495550393",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Funes, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493855062",
-    "titulo": "JEFE SALA REAL TIME",
-    "empresa": "YPF SA",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/jefe-sala-real-time-at-ypf-4493855062",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493855062",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493837790",
-    "titulo": "Operador/a de Campo de Sistemas Eléctricos y Generación de Energía",
-    "empresa": "Pan American Energy",
-    "ubicacion": "Comodoro Rivadavia, Provincia del Chubut, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-a-de-campo-de-sistemas-el%C3%A9ctricos-y-generaci%C3%B3n-de-energ%C3%ADa-at-pan-american-energy-4493837790",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493837790",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Comodoro Rivadavia, Provincia del Chubut, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493821440",
-    "titulo": "Asesor/a Comercial Técnico (Turismo)",
-    "empresa": "Avalian",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-a-comercial-t%C3%A9cnico-turismo-at-avalian-4493821440",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493821440",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4493855087",
-    "titulo": "Analista de Soporte de aplicaciones SR",
-    "empresa": "Sofre Digital SA",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-26T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-soporte-de-aplicaciones-sr-at-sofre-digital-sa-4493855087",
-    "descripcion": null,
-    "capturado": "2026-11-27T11:42:07.449413",
-    "id": "linkedin:4493855087",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
     ]
   }
 ]
