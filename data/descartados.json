@@ -1,6 +1,40 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4499910442",
+    "titulo": "Operador Torn CNC, control FANUC.",
+    "empresa": "Rubicon Industria Metalúrgica SRL",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-13T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-torn-cnc-control-fanuc-4499910442",
+    "descripcion": null,
+    "capturado": "2026-12-14T02:13:40.488649",
+    "id": "linkedin:4499910442",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500915934",
+    "titulo": "Utility Systems Operator I – Open until 12/28/26",
+    "empresa": "New Mexico Association of Counties",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-13T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/utility-systems-operator-i-%E2%80%93-open-until-12-28-26-at-new-mexico-association-of-counties-4500915934",
+    "descripcion": null,
+    "capturado": "2026-12-14T02:13:40.488649",
+    "id": "linkedin:4500915934",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4500553761",
     "titulo": "Emergency Communications Specialist 1 – Advanced – Open until 1/1/27",
     "empresa": "New Mexico Association of Counties",
@@ -2638,74 +2672,6 @@
     "id": "linkedin:4496080776",
     "motivos_descarte": [
       "ingles_alto: «ingles avanzado»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495395498",
-    "titulo": "Directional Drillers and MWD Engineers",
-    "empresa": "Total Directional Services, LLC",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/directional-drillers-and-mwd-engineers-at-total-directional-services-llc-4495395498",
-    "descripcion": null,
-    "capturado": "2026-11-29T11:39:30.550021",
-    "id": "linkedin:4495395498",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495359099",
-    "titulo": "Search Engine Evaluator - Spanish (Argentina)",
-    "empresa": "RWS",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-28T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/search-engine-evaluator-spanish-argentina-at-rws-4495359099",
-    "descripcion": null,
-    "capturado": "2026-11-29T11:39:30.550021",
-    "id": "linkedin:4495359099",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4491617471",
-    "titulo": "Gastroenterólogo",
-    "empresa": "INGED | Instituto Norpatagonico de Gastroenterología y Endoscopia Digestiva",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-28T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/gastroenter%C3%B3logo-at-inged-instituto-norpatagonico-de-gastroenterolog%C3%ADa-y-endoscopia-digestiva-4491617471",
-    "descripcion": null,
-    "capturado": "2026-11-29T11:39:30.550021",
-    "id": "linkedin:4491617471",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496048133",
-    "titulo": "Project Manager (Inglés Bilingüe) – Remoto",
-    "empresa": "Marketers by Adlatina",
-    "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-28T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/project-manager-ingl%C3%A9s-biling%C3%BCe-%E2%80%93-remoto-at-marketers-by-adlatina-4496048133",
-    "descripcion": null,
-    "capturado": "2026-11-29T11:39:30.550021",
-    "id": "linkedin:4496048133",
-    "motivos_descarte": [
-      "ingles_alto: «bilingue»"
     ]
   }
 ]
