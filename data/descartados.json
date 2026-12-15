@@ -1,6 +1,381 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4500352942",
+    "titulo": "Ejecutivo de ventas de PLAN DE AHORRO",
+    "empresa": "Car One",
+    "ubicacion": "Tortuguitas, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-de-plan-de-ahorro-at-car-one-4500352942",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500352942",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501296591",
+    "titulo": "INGENIERO PROCESISTA SR – Construcción TEPF (Oil and Gas)",
+    "empresa": "DG Consultores en Recursos Humanos",
+    "ubicacion": "Cipolletti, Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-procesista-sr-%E2%80%93-construcci%C3%B3n-tepf-oil-and-gas-at-dg-consultores-en-recursos-humanos-4501296591",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501296591",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Cipolletti, Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "B1CE60709DF173FF61373E686DCF3405",
+    "titulo": "Operador de Corte Láser CNC/Punzonador para Metalurgica",
+    "empresa": "Focus - Gestión Integral de Rrhh",
+    "ubicacion": "Córdoba, Córdoba",
+    "modalidad": null,
+    "salario": "$ 800.000",
+    "fecha_publicacion": "2026-12-14T17:05:33",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-corte-laser-cncpunzonador-para-metalurgica-zona-malvinas-argentinas-en-cordoba-B1CE60709DF173FF61373E686DCF3405",
+    "descripcion": "Operador de Corte Láser CNC Industria Metalúrgica Zona: Malvinas Argentinas, Córdoba Lunes a viernes full time + sábados medio día Incorporación inmediata Importante empresa metalúrgica se encuentra en la búsqueda de un Operador de Corte Láser CNC con experiencia, para sumarse a su equipo de producción. Principales responsabilidades: Operar y configurar equipos de corte láser CNC para el procesamiento de piezas metálicas Interpretar planos técnicos y ajustar parámetros de corte Analizar resultados y realizar correcciones para optimizar el proceso Coordinar con el equipo de producción para cumplir plazos de entrega Colaborar con el área de calidad asegurando estándares requeridos Realizar mantenimiento básico y detección de fallas Requisitos (EXCLUYENTES): Experiencia mínima de 2 años en corte láser CNC en industria metalúrgica Secundario completo (preferentemente técnico) Conocimiento en lectura de planos Manejo básico de PC y sistemas de gestión Movilidad propia Se valorará: Conocimientos en AutoCAD / SolidWorks Experiencia en entornos productivos industriales Manejo de CAD-CAM Competencias clave: Atención al detalle y precisión Resolución de problemas técnicos Trabajo en equipo y coordinación interáreas Orientación a resultados Beneficios: Excelente clima laboral en un entorno dinámico Oportunidades de formación y desarrollo profesional Trabajo junto a un equipo especializado en metalurgia. -Requerimientos- Educación mínima: Terciario 2 años de experiencia Edad: entre 25 y 35 años Palabras clave: operator, operario, operator, area",
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "computrabajo:B1CE60709DF173FF61373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500164838",
+    "titulo": "Servicio de atención al cliente",
+    "empresa": "La Recta Imprenta",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/servicio-de-atenci%C3%B3n-al-cliente-at-la-recta-imprenta-4500164838",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500164838",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501275525",
+    "titulo": "Analista Contable SSR",
+    "empresa": "SCARABELLI | Executive Search",
+    "ubicacion": "Monte Cristo, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-contable-ssr-at-scarabelli-executive-search-4501275525",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501275525",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Monte Cristo, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501968171",
+    "titulo": "Maintenance and General Services Supervisor",
+    "empresa": "CNGR Advanced Material",
+    "ubicacion": "San Salvador de Jujuy, Jujuy, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/maintenance-and-general-services-supervisor-at-cngr-advanced-material-4501968171",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501968171",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Salvador de Jujuy, Jujuy, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501261083",
+    "titulo": "Communications Manager",
+    "empresa": "EPAM Systems",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/communications-manager-at-epam-systems-4501261083",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501261083",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500315914",
+    "titulo": "Analista de Relaciones Públicas",
+    "empresa": "Huellas (ONG)",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-relaciones-p%C3%BAblicas-at-huellas-ong-4500315914",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500315914",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501241531",
+    "titulo": "Software Engineer (WordPress) ID105576",
+    "empresa": "AgileEngine",
+    "ubicacion": "Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/software-engineer-wordpress-id105576-at-agileengine-4501241531",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501241531",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500310378",
+    "titulo": "Ejecutivo de ventas comerciales",
+    "empresa": "COMER SAS",
+    "ubicacion": "Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-comerciales-at-comer-sas-4500310378",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500310378",
+    "motivos_descarte": [
+      "ventas: «ventas»",
+      "ubicacion fuera de zona: «Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500322468",
+    "titulo": "Inspector/a de Calidad Senior",
+    "empresa": "Clusterciar",
+    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-a-de-calidad-senior-at-clusterciar-4500322468",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500322468",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502202583",
+    "titulo": "Quality Assurance Engineer Ii - Argentina",
+    "empresa": "Capitolis",
+    "ubicacion": "Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/quality-assurance-engineer-ii-argentina-at-capitolis-4502202583",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4502202583",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499965956",
+    "titulo": "Investigador posdoctoral",
+    "empresa": "UNRC - IMICO (CONICET)",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/investigador-posdoctoral-4499965956",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4499965956",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502200805",
+    "titulo": "Operatore Telefonico Bilingue IT-ES | Remote Argentina",
+    "empresa": "easypeasyfluent",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operatore-telefonico-bilingue-it-es-remote-argentina-at-easypeasyfluent-4502200805",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4502200805",
+    "motivos_descarte": [
+      "ingles_alto: «bilingue»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4499998427",
+    "titulo": "Ejecutivo/a de Ventas Telefónicas Part-Time",
+    "empresa": "Conectando Puntos",
+    "ubicacion": "Tandil, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-a-de-ventas-telef%C3%B3nicas-part-time-at-conectando-puntos-4499998427",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4499998427",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501965887",
+    "titulo": "(fluent English) Customer Support Consultant, fintech (remotely)",
+    "empresa": "SupportYourApp",
+    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/fluent-english-customer-support-consultant-fintech-remotely-at-supportyourapp-4501965887",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501965887",
+    "motivos_descarte": [
+      "ingles_alto: «fluent english»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501963556",
+    "titulo": "Operario de produccion para empresa de premoldeados de hormigon arquitectónico",
+    "empresa": "Julio Bellone y Asociados",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operario-de-produccion-para-empresa-de-premoldeados-de-hormigon-arquitect%C3%B3nico-at-julio-bellone-y-asociados-4501963556",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501963556",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500308955",
+    "titulo": "Guardias de Seguridad para-RIO CUARTO - Córdoba",
+    "empresa": "Securion",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/guardias-de-seguridad-para-rio-cuarto-c%C3%B3rdoba-at-securion-4500308955",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500308955",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501952866",
+    "titulo": "Supervisor de Planta de Premoldeados de Hormigon",
+    "empresa": "Julio Bellone y Asociados",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-planta-de-premoldeados-de-hormigon-at-julio-bellone-y-asociados-4501952866",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501952866",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501230499",
+    "titulo": "Team Leader | Rosario",
+    "empresa": "NeuralSoft",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/team-leader-rosario-at-neuralsoft-4501230499",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4501230499",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500341754",
+    "titulo": "Representante de ventas de dispositivos médicos",
+    "empresa": "Biobarica - Hyperbaric Systems",
+    "ubicacion": "Buenos Aires y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/representante-de-ventas-de-dispositivos-m%C3%A9dicos-at-biobarica-hyperbaric-systems-4500341754",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500341754",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500328950",
+    "titulo": "Operario/a Mantenimiento Eléctrico y Mecánico",
+    "empresa": "Randstad Argentina",
+    "ubicacion": "Timbúes, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-14T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operario-a-mantenimiento-el%C3%A9ctrico-y-mec%C3%A1nico-at-randstad-argentina-4500328950",
+    "descripcion": null,
+    "capturado": "2026-12-15T08:04:23.853157",
+    "id": "linkedin:4500328950",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Timbúes, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4499910442",
     "titulo": "Operador Torn CNC, control FANUC.",
     "empresa": "Rubicon Industria Metalúrgica SRL",
@@ -2553,125 +2928,6 @@
     "id": "linkedin:4494525793",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495666007",
-    "titulo": "Production Supervisor",
-    "empresa": "Flowserve Corporation",
-    "ubicacion": "Mendoza, Mendoza, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/production-supervisor-at-flowserve-corporation-4495666007",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4495666007",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496334568",
-    "titulo": "Técnico eléctrico",
-    "empresa": "STIB Ingeniería de Aplicación",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-el%C3%A9ctrico-at-stib-ingenier%C3%ADa-de-aplicaci%C3%B3n-4496334568",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4496334568",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494285670",
-    "titulo": "Data Entry Semi Sr",
-    "empresa": "Nodo Paid Media Solutions",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/data-entry-semi-sr-at-nodo-paid-media-solutions-4494285670",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4494285670",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496056078",
-    "titulo": "Especialista en marketing",
-    "empresa": "Yukteswar Import",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/especialista-en-marketing-at-yukteswar-import-4496056078",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4496056078",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496063808",
-    "titulo": "CADRE SUPERIEUR DE SANTE - PÔLE DE PSYCHIATRIE ET INFANTO-JUVÉNILE",
-    "empresa": "CENTRE HOSPITALIER DE JONZAC",
-    "ubicacion": "Cañada de Gómez, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/cadre-superieur-de-sante-p%C3%B4le-de-psychiatrie-et-infanto-juv%C3%A9nile-at-centre-hospitalier-de-jonzac-4496063808",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4496063808",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Cañada de Gómez, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4454337278",
-    "titulo": "Machinist",
-    "empresa": "The Timken Company",
-    "ubicacion": "Rosario y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/machinist-at-the-timken-company-4454337278",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4454337278",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496080776",
-    "titulo": "Médico(A) Medi‐Spa A Bordo De Crucero | Inglés Avanzado Requerido",
-    "empresa": "OneSpaWorld",
-    "ubicacion": "Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-29T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/m%C3%A9dico-a-medi%E2%80%90spa-a-bordo-de-crucero-ingl%C3%A9s-avanzado-requerido-at-onespaworld-4496080776",
-    "descripcion": null,
-    "capturado": "2026-11-30T11:47:44.726130",
-    "id": "linkedin:4496080776",
-    "motivos_descarte": [
-      "ingles_alto: «ingles avanzado»"
     ]
   }
 ]

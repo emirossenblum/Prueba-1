@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-14T02:13:40.488649",
+  "inicio": "2026-12-15T08:04:23.853157",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -32,7 +32,7 @@
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 51,
+      "encontrados": 56,
       "errores": []
     },
     "weremoto": {
@@ -63,12 +63,9 @@
       ]
     },
     "linkedin": {
-      "estado": "parcial",
-      "encontrados": 129,
-      "errores": [
-        "cobertura: HTTP 429",
-        "Operador de consola: HTTP 429"
-      ]
+      "estado": "ok",
+      "encontrados": 169,
+      "errores": []
     },
     "indeed": {
       "estado": "error",
@@ -98,8 +95,8 @@
       ]
     }
   },
-  "fin": "2026-12-14T02:22:48.453428",
-  "nuevos_totales": 29,
-  "publicados": 27,
-  "descartados": 2
+  "fin": "2026-12-15T08:13:12.078582",
+  "nuevos_totales": 86,
+  "publicados": 64,
+  "descartados": 22
 }
