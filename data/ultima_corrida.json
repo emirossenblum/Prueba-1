@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-15T08:04:23.853157",
+  "inicio": "2026-12-16T04:53:00.325411",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -63,9 +63,13 @@
       ]
     },
     "linkedin": {
-      "estado": "ok",
-      "encontrados": 169,
-      "errores": []
+      "estado": "parcial",
+      "encontrados": 158,
+      "errores": [
+        "operador de audio: HTTP 429",
+        "Operador de aire: HTTP 429",
+        "Transmisiones deportivas: HTTP 429"
+      ]
     },
     "indeed": {
       "estado": "error",
@@ -95,8 +99,8 @@
       ]
     }
   },
-  "fin": "2026-12-15T08:13:12.078582",
-  "nuevos_totales": 86,
-  "publicados": 64,
-  "descartados": 22
+  "fin": "2026-12-16T05:02:12.451966",
+  "nuevos_totales": 61,
+  "publicados": 45,
+  "descartados": 16
 }

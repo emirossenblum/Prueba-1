@@ -1,6 +1,278 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4500798951",
+    "titulo": "Ejecutivo comercial B2B",
+    "empresa": "KiteProp",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-16T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-comercial-b2b-at-kiteprop-4500798951",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4500798951",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "16872ED4ACCB675161373E686DCF3405",
+    "titulo": "Operador y Programador CNC",
+    "empresa": "ManpowerGroup",
+    "ubicacion": "Villa Gdor. Gálvez, Santa Fe",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T13:54:08",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-y-programador-cnc-en-villa-gdor-galvez-16872ED4ACCB675161373E686DCF3405",
+    "descripcion": "Estamos seleccionando para importante empresa del rubro metalúrgico Operador y Programador de Centro Mecanicazo. Zona de Trabajo: Villa Gobernador Galvez, Santa Fe Jornada Laboral: Full Time Esquema de Empleo: Presencial Modalidad de Contratación: Eventual Las principales funciones del puesto serán: · Interpretar planos mecánicos y especificaciones técnicas. · Programar centros de mecanizado CNC (a pie de máquina) · Preparar y realizar el set-up de máquinas, herramientas y dispositivos. · Seleccionar herramientas y definir parámetros de corte. · Operar la máquina durante la producción. · Controlar dimensionalmente las piezas utilizando instrumentos de medición (calibre, micrómetro, alesómetro, comparador, etc.). Requisitos: · Formación técnica (Técnico Mecánico, Electromecánico o afín). · Experiencia comprobable en centros de mecanizado CNC. · Conocimientos de programación ISO (G y M Codes). · Lectura e interpretación de planos. · Conocimiento de herramientas de corte y materiales. Al postularte o avanzar en este proceso, aceptás el tratamiento de tus datos personales conforme a nuestra Política de Privacidad, en cumplimiento de la Ley 25.326. ManpowerGroup Argentina tratará tu información exclusivamente con fines de evaluación y contacto en relación con oportunidades laborales. Podés ejercer tus derechos de acceso, rectificación o supresión cuando lo desees. En ManpowerGroup promovemos una cultura inclusiva y diversa basada en el respeto y en la igualdad de oportunidades.-Requerimientos- Educación mínima: Terciario años de experiencia Palabras clave: operator, operario, operator, developer, desarrollador",
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "computrabajo:16872ED4ACCB675161373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Villa Gdor. Gálvez, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "6A36AD99CA75CC6861373E686DCF3405",
+    "titulo": "Operarios/as de Limpieza  / Cobertura Vacaciones",
+    "empresa": "Grupo Ceta Argentina",
+    "ubicacion": "Pilar, Buenos Aires",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T13:53:11",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operariosas-de-limpieza--cobertura-vacaciones-en-pilar-6A36AD99CA75CC6861373E686DCF3405",
+    "descripcion": "En Metroyage, empresa de Grupo Ceta, con amplia trayectoria y reconocimiento en el mercado, nos encontramos en la búsqueda de operarios/as de maestranza para incorporarse a distintos servicios. Somos una empresa especializada en la tercerización de servicios de limpieza y mantenimiento, con una importante cartera de clientes y presencia en diferentes rubros, como oficinas, locales comerciales, consorcios e industrias. Principales responsabilidades: Limpieza en espacios comunes: oficinas, pasillos, baños, comedor, cocina, vidrios, etc. Manejo de aspiradora, lustradora e hidro-lavadora Requisitos: Experiencia previa en tareas de limpieza (Excluyente) Modalidad de trabajo: Contratación eventual Jornada: Full Time Residencia: Ricardo Rojas, Pilar, Zonas aledañas Valoramos: Buena presencia y trato cordial. Disponibilidad y compromiso para cumplir con los horarios asignados. ¿Qué ofrecemos? Acompañamiento y seguimiento por parte de nuestro equipo de supervisión. Un ámbito de trabajo formal y organizado · Si contás con experiencia en experiencia previa en tareas descriptas y querés asumir un nuevo desafío profesional, ¡Postulate! Metroyage, orgullosos de pertenecer a Grupo Ceta.-Requerimientos- Educación mínima: Secundaria 2 años de experiencia Edad: entre 20 y 40 años Palabras clave: aseo, higiene, cleaning, limpieza, tourism, viaje, travel, vacaciones, holidays, turistico, tourist, turismo",
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "computrabajo:6A36AD99CA75CC6861373E686DCF3405",
+    "motivos_descarte": [
+      "ventas: «cartera de clientes»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500713283",
+    "titulo": "Sports Match Reporter / Data Scout – Argentina,Colón",
+    "empresa": "FeedConstruct",
+    "ubicacion": "Colón, Provincia de Entre Ríos, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sports-match-reporter-data-scout-%E2%80%93-argentina-col%C3%B3n-at-feedconstruct-4500713283",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4500713283",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Colón, Provincia de Entre Ríos, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502701317",
+    "titulo": "Operador de Torno",
+    "empresa": "Starplastic Sa",
+    "ubicacion": "Comuna de Mi Granja, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-de-torno-at-starplastic-sa-4502701317",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502701317",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Comuna de Mi Granja, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500735654",
+    "titulo": "Responsable de Marketing",
+    "empresa": "COOIDi",
+    "ubicacion": "Paso de los Libres, Corrientes, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/responsable-de-marketing-at-cooidi-4500735654",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4500735654",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Paso de los Libres, Corrientes, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501103168",
+    "titulo": "Guardias de Seguridad para - MALAGUEÑO Y alrededores.",
+    "empresa": "Securion",
+    "ubicacion": "Malagueño, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/guardias-de-seguridad-para-malague%C3%B1o-y-alrededores-at-securion-4501103168",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4501103168",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Malagueño, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502747606",
+    "titulo": "Ingeniero/a de Procesos",
+    "empresa": "Main Clue",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-a-de-procesos-at-main-clue-4502747606",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502747606",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502751471",
+    "titulo": "Ingeniero/a de Procesos para Visualización de Facilities",
+    "empresa": "HumanArt+",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-a-de-procesos-para-visualizaci%C3%B3n-de-facilities-at-humanart%2B-4502751471",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502751471",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502771248",
+    "titulo": "Operations Support Coordinator",
+    "empresa": "Millicom (Tigo)",
+    "ubicacion": "Funes, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operations-support-coordinator-at-millicom-tigo-4502771248",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502771248",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Funes, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502668439",
+    "titulo": "(Fluent English) Marketplace Operations Specialist (remote)",
+    "empresa": "SupportYourApp",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/fluent-english-marketplace-operations-specialist-remote-at-supportyourapp-4502668439",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502668439",
+    "motivos_descarte": [
+      "ingles_alto: «fluent english»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500798307",
+    "titulo": "Vendedor/a de Planes de Ahorro - Grupo Taraborelli",
+    "empresa": "Grupo Taraborelli",
+    "ubicacion": "San Carlos de Bariloche, Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-de-planes-de-ahorro-grupo-taraborelli-at-grupo-taraborelli-4500798307",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4500798307",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Carlos de Bariloche, Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502763523",
+    "titulo": "Operations Technical",
+    "empresa": "Millicom (Tigo)",
+    "ubicacion": "Funes, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operations-technical-at-millicom-tigo-4502763523",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502763523",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Funes, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501810471",
+    "titulo": "Operador Mecánico",
+    "empresa": "SSR Mining Inc.",
+    "ubicacion": "Mina Pirquitas, Jujuy, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-mec%C3%A1nico-at-ssr-mining-inc-4501810471",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4501810471",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mina Pirquitas, Jujuy, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502698699",
+    "titulo": "Ejecutivo de Ventas IT- Gobierno y Sector Publico",
+    "empresa": "SONDA",
+    "ubicacion": "Buenos Aires, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-it-gobierno-y-sector-publico-at-sonda-4502698699",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502698699",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502687107",
+    "titulo": "Ejecutivo Comercial IT",
+    "empresa": "SONDA",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-15T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-comercial-it-at-sonda-4502687107",
+    "descripcion": null,
+    "capturado": "2026-12-16T04:53:00.325411",
+    "id": "linkedin:4502687107",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4500352942",
     "titulo": "Ejecutivo de ventas de PLAN DE AHORRO",
     "empresa": "Car One",
@@ -2605,329 +2877,6 @@
     "id": "linkedin:4497048095",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Nelson, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494825681",
-    "titulo": "Experto en Ventas B2B",
-    "empresa": "MeCubro",
-    "ubicacion": "Buenos Aires y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/experto-en-ventas-b2b-at-mecubro-4494825681",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494825681",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494860111",
-    "titulo": "Inspector/a de Calidad",
-    "empresa": "Clusterciar",
-    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-a-de-calidad-at-clusterciar-4494860111",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494860111",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496734690",
-    "titulo": "Contador(a) Público(a) Nacional SSr",
-    "empresa": "Julio Bellone y Asociados",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/contador-a-p%C3%BAblico-a-nacional-ssr-at-julio-bellone-y-asociados-4496734690",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496734690",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496729751",
-    "titulo": "Analista Senior de Administración. Contador o Licenciado en administración",
-    "empresa": "Julio Bellone y Asociados",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-senior-de-administraci%C3%B3n-contador-o-licenciado-en-administraci%C3%B3n-at-julio-bellone-y-asociados-4496729751",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496729751",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496561492",
-    "titulo": "Calderistas / Compresoristas Industriales",
-    "empresa": "CALYCON S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/calderistas-compresoristas-industriales-at-calycon-s-a-4496561492",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496561492",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496569268",
-    "titulo": "Vendedor Call Center",
-    "empresa": "Litoral Movil",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-call-center-at-litoral-movil-4496569268",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496569268",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496554857",
-    "titulo": "Supervisor de taller metalurgico",
-    "empresa": "Porta Hnos. S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-01T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-taller-metalurgico-at-porta-hnos-s-a-4496554857",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496554857",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "F3388BE8DD1945BB61373E686DCF3405",
-    "titulo": "Técnico/a de Electrónica y Pantallas LED en Cordoba Capital",
-    "empresa": "Patocchi Passera",
-    "ubicacion": "Córdoba, Córdoba",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T20:00:03",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnicoa-de-electronica-y-pantallas-led-en-cordoba-capital-en-cordoba-F3388BE8DD1945BB61373E686DCF3405",
-    "descripcion": "En TNX buscamos sumar una persona a nuestro equipo técnico en expansión. Si te apasiona la electrónica, el armado y la tecnología audiovisual, esta oportunidad es para vos. Principales responsabilidades: Armado y ensamblado de pantallas LED (integración de módulos y componentes). Reparación y mantenimiento de equipos LED, sonido e iluminación. Instalaciones técnicas en locaciones comerciales, eventos, shoppings y centros de salud . Requisitos del perfil: Formación: Egresado/a de colegio técnico, y/o con experiencia y base sólida en electrónica. Experiencia previa: Valoramos experiencia en reparación de celulares, televisores, computadoras, equipos de sonido, iluminación o cableado. Disponibilidad horaria: Flexibilidad.-Requerimientos- Educación mínima: Terciario 3 años de experiencia Edad: entre 22 y 45 años Palabras clave: tecnologo, tecnico, tech, technician, technology, tecnologia, technologist",
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "computrabajo:F3388BE8DD1945BB61373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "14D1833A6B55639861373E686DCF3405",
-    "titulo": "Operador de centro de mecanizado",
-    "empresa": "Consultores de Empresas",
-    "ubicacion": "Rosario, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T19:59:28",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-centro-de-mecanizado-en-rosario-14D1833A6B55639861373E686DCF3405",
-    "descripcion": "Desde Consultores de Empresas nos encontramos en la búsqueda de un Operador de Centro de Mecanizado para importante empresa ubicada en Rosario. Requisitos excluyentes: Técnico mecánico, electromecánico o afín, con título secundario finalizado. Experiencia comprobable mínima de 1 año en operación de centros de mecanizado de 3 y 4 ejes. Se valorará: Experiencia en centros de mecanizado de 5 ejes. Experiencia en el rubro metalúrgico. Residir en Rosario o localidades aledañas.-Requerimientos- Educación mínima: Secundaria años de experiencia Palabras clave: operator, operario, operator",
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "computrabajo:14D1833A6B55639861373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "B30D80DE35038F2B61373E686DCF3405",
-    "titulo": "Editor/a con perfil tecnológico para formarse como Analista PIM",
-    "empresa": "CRITERIA Smart Cataloging",
-    "ubicacion": "Mar del Plata, Buenos Aires",
-    "modalidad": null,
-    "salario": "$ 1.200.000",
-    "fecha_publicacion": "2026-11-30T15:58:37",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-editora-con-perfil-tecnologico-para-formarse-como-analista-pim-en-mar-del-plata-B30D80DE35038F2B61373E686DCF3405",
-    "descripcion": "Sobre CRITERIA CRITERIA es una agencia chica, especializada en una sola cosa: la gestión de información de producto (PIM). Ordenamos, limpiamos y completamos los catálogos de empresas que venden en web, ecommerce y marketplaces, con proyectos en Argentina, México, Uruguay, España y Estados Unidos. Somos un equipo de seis personas y estamos creciendo. Por qué buscamos un perfil editorial Para nosotros, ordenar un catálogo no es un trabajo técnico: es un trabajo editorial. Una misma marca escrita de cinco formas - con tilde, sin tilde, con espacio, en mayúscula - para el sistema son cinco marcas distintas. Los filtros dejan de funcionar, el buscador no encuentra el producto y el cliente termina comprando en otro lado. Es más fácil enseñarle lo técnico a alguien que cuida el lenguaje que enseñarle edición a un técnico. Por eso la formación como Analista PIM corre por nuestra cuenta. A quién buscamos Experiencia en edición, corrección o redacción, de 3 a 5 años. Afinidad con la tecnología: planillas, sistemas y herramientas nuevas que no asustan. Inglés fluido, leído y hablado: trabajamos con clientes y plataformas en inglés. Lo que más valoramos Un catálogo tiene miles de productos y nunca va a estar perfecto. No todos los errores pesan lo mismo: una coma de más en una descripción puede esperar; un talle mal cargado deja un producto afuera de la búsqueda. Buscamos a alguien con ojo para el detalle que también sepa levantar la vista, distinguir lo prioritario de lo secundario y entregar a tiempo. La perfección no existe, pero en el camino de hallarla podemos encontrarnos con la excelencia. Qué vas a hacer Sanear y normalizar información de producto: atributos, categorías, vocabularios controlados. Diseñar y aplicar taxonomías para catálogos de distintos rubros. Trabajar dentro de plataformas PIM como Akeneo, Sales Layer o Plytix. Qué ofrecemos Formación completa como Analista PIM, a cargo del equipo. Proyectos reales con empresas de varios países. [Modalidad: remota / híbrida] [Freelance] · [Carga horaria variable] El desafío No es un trabajo para dejar de ser editor/a. Es la oportunidad de llevar el oficio a un lugar donde todavía casi nadie lo aplica. El proceso incluye una entrevista y una prueba práctica sobre un catálogo real, anonimizado. Si te interesa, esperamos tu CV.-Requerimientos- Educación mínima: Universitario 3 años de experiencia Palabras clave: analyst",
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "computrabajo:B30D80DE35038F2B61373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mar del Plata, Buenos Aires»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "617F97BF4879B1A661373E686DCF3405",
-    "titulo": "Operadores/as de producción",
-    "empresa": "CONCEPTO EMPRESARIO S.A.",
-    "ubicacion": "Pérez, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T13:59:28",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadoresas-de-produccion-perez-zavalla-en-perez-617F97BF4879B1A661373E686DCF3405",
-    "descripcion": "Nos encontramos en búsqueda de operadores/as de producción para industria metalúrgica del Gran Rosario. La búsqueda se orienta a candidatos/as que cuenten con experiencia previa en producción en plantas industriales, preferentemente con conocimientos en el manejo de puente grúa, que sean proactivos, con ganas de trabajar y con un alto compromiso con las tareas. Se requiere: • Título técnico o secundario completo bajo otra modalidad. • Lugar de residencia: Perez, Zavalla, Soldini, zona oeste de Rosario. • Movilidad propia (pref) • Amplia disponibilidad horaria para trabajar en turnos rotativos. Esperamos tu postulación. -Requerimientos- Educación mínima: Secundaria 1 año de experiencia Conocimientos: Producción, Manejo de máquinas Palabras clave: production, produce, fabricacion, manufactoring, elaboracion, making, manufactura, produccion",
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "computrabajo:617F97BF4879B1A661373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Pérez, Santa Fe»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496393711",
-    "titulo": "Importante Clínica Estética selecciona un/a Responsable de Marketing Digital y Contenidos",
-    "empresa": "Universia Argentina",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/importante-cl%C3%ADnica-est%C3%A9tica-selecciona-un-a-responsable-de-marketing-digital-y-contenidos-at-universia-argentina-4496393711",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496393711",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494561444",
-    "titulo": "Quality Analyst",
-    "empresa": "ChampionX",
-    "ubicacion": "Añelo, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/quality-analyst-at-championx-4494561444",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494561444",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Añelo, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494560668",
-    "titulo": "Analista de Gestión Documental",
-    "empresa": "Clusterciar",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-gesti%C3%B3n-documental-at-clusterciar-4494560668",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494560668",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496351365",
-    "titulo": "Softwareista / Especialista en Automatización Industrial",
-    "empresa": "CALYCON S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/softwareista-especialista-en-automatizaci%C3%B3n-industrial-at-calycon-s-a-4496351365",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496351365",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494538232",
-    "titulo": "Planificador - Programador de Obra Neuquen",
-    "empresa": "INCRO",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/planificador-programador-de-obra-neuquen-at-incro-4494538232",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494538232",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494561515",
-    "titulo": "COORDINADOR DE SERVICIOS GENERALES",
-    "empresa": "Clusterciar",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/coordinador-de-servicios-generales-at-clusterciar-4494561515",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494561515",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496534661",
-    "titulo": "ASESOR COMERCIAL - Córdoba",
-    "empresa": "SanCor Salud Grupo de Medicina Privada",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-c%C3%B3rdoba-at-sancor-salud-grupo-de-medicina-privada-4496534661",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4496534661",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494525793",
-    "titulo": "Inspector Técnico de Obras Mecánica Piping",
-    "empresa": "Clusterciar",
-    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-11-30T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-t%C3%A9cnico-de-obras-mec%C3%A1nica-piping-at-clusterciar-4494525793",
-    "descripcion": null,
-    "capturado": "2026-12-01T12:58:29.208977",
-    "id": "linkedin:4494525793",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
     ]
   }
 ]
