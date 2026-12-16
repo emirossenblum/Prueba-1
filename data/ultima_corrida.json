@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-16T04:53:00.325411",
+  "inicio": "2026-12-16T20:04:16.968572",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -26,13 +26,35 @@
   ],
   "portales": {
     "bumeran": {
-      "estado": "ok",
+      "estado": "error",
       "encontrados": 0,
-      "errores": []
+      "errores": [
+        "periodista deportivo: HTTP 403",
+        "cronista: HTTP 403",
+        "redactor: HTTP 403",
+        "operador de sonido: HTTP 403",
+        "comunicador: HTTP 403",
+        "periodista: HTTP 403",
+        "productor periodístico: HTTP 403",
+        "editor web: HTTP 403",
+        "cobertura: HTTP 403",
+        "fútbol: HTTP 403",
+        "operador de audio: HTTP 403",
+        "Operador de consola: HTTP 403",
+        "Operador de estudio: HTTP 403",
+        "Operador de radio: HTTP 403",
+        "Productor radial: HTTP 403",
+        "Operador de aire: HTTP 403",
+        "Operador técnico: HTTP 403",
+        "Técnico de sonido: HTTP 403",
+        "Sonidista: HTTP 403",
+        "Productor de transmisiones deportivas: HTTP 403",
+        "Transmisiones deportivas: HTTP 403"
+      ]
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 56,
+      "encontrados": 55,
       "errores": []
     },
     "weremoto": {
@@ -64,11 +86,11 @@
     },
     "linkedin": {
       "estado": "parcial",
-      "encontrados": 158,
+      "encontrados": 166,
       "errores": [
-        "operador de audio: HTTP 429",
-        "Operador de aire: HTTP 429",
-        "Transmisiones deportivas: HTTP 429"
+        "redactor: HTTP 429",
+        "comunicador: HTTP 429",
+        "Operador técnico: HTTP 429"
       ]
     },
     "indeed": {
@@ -99,8 +121,8 @@
       ]
     }
   },
-  "fin": "2026-12-16T05:02:12.451966",
-  "nuevos_totales": 61,
+  "fin": "2026-12-16T20:19:37.664547",
+  "nuevos_totales": 56,
   "publicados": 45,
-  "descartados": 16
+  "descartados": 11
 }
