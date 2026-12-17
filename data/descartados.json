@@ -1,6 +1,108 @@
 [
   {
     "portal": "computrabajo",
+    "portal_id": "4C557A8E5780219C61373E686DCF3405",
+    "titulo": "Operarios/as de Limpieza  / Cobertura Vacaciones / Cañuelas",
+    "empresa": "Grupo Ceta Argentina",
+    "ubicacion": "Cañuelas, Buenos Aires",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T12:58:35",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operariosas-de-limpieza--cobertura-vacaciones-canuelas-en-canuelas-4C557A8E5780219C61373E686DCF3405",
+    "descripcion": "En Metroyage, empresa de Grupo Ceta, con amplia trayectoria y reconocimiento en el mercado, nos encontramos en la búsqueda de operarios/as de maestranza para incorporarse a distintos servicios. Somos una empresa especializada en la tercerización de servicios de limpieza y mantenimiento, con una importante cartera de clientes y presencia en diferentes rubros, como oficinas, locales comerciales, consorcios e industrias. Principales responsabilidades: Limpieza en espacios comunes: oficinas, pasillos, baños, comedor, cocina, vidrios, etc. Manejo de aspiradora, lustradora e hidro-lavadora Requisitos: Experiencia previa en tareas de limpieza (Excluyente) Modalidad de trabajo: Contratación eventual Jornada: Full Time Residencia: Cañuelas y/o Zonas Aledañas Valoramos: Buena presencia y trato cordial. Disponibilidad y compromiso para cumplir con los horarios asignados. ¿Qué ofrecemos? Acompañamiento y seguimiento por parte de nuestro equipo de supervisión. Un ámbito de trabajo formal y organizado · Si contás con experiencia en experiencia previa en tareas descriptas y querés asumir un nuevo desafío profesional, ¡Postulate! Metroyage, orgullosos de pertenecer a Grupo Ceta.-Requerimientos- Educación mínima: Secundaria 2 años de experiencia Edad: entre 20 y 40 años Palabras clave: aseo, higiene, cleaning, limpieza, tourism, viaje, travel, vacaciones, holidays, turistico, tourist, turismo",
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "computrabajo:4C557A8E5780219C61373E686DCF3405",
+    "motivos_descarte": [
+      "ventas: «cartera de clientes»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "E0BCDFD32989583361373E686DCF3405",
+    "titulo": "Operador de Plantas Efluentes",
+    "empresa": "Bioingepro S.r.l",
+    "ubicacion": "Arocena, Santa Fe",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T11:59:30",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-plantas-efluentes-en-arocena-E0BCDFD32989583361373E686DCF3405",
+    "descripcion": "Se ocupará del mantenimiento integral de nuestras plantas potabilizadoras Controlar correcto funcionamiento de la planta, toma de muestras, emisión de planillas de reportes e incidentes, limpieza del sector, mantenimiento general. Revisión general de equipos e instalaciones. 1. Medición del nivel de aceite en sopladores y reductores. 2. Controlar la presión de trabajo de los sopladores. 3. Controlar el estado de los filtros de aire de los sopladores. 4. Controlar el funcionamiento de los accionamientos de nivel de pozo de entrada y de salida. 5. Controlar el estado de las guías de las bombas del pozo de entrada y salida. 6. Controlar el estado de las uñas de enganche de las bombas del pozo de entrada y salida. 7. Confeccionar las planillas de control. 8. Limpieza de la planta y sus equipos, incluyendo: - Canasto de entrada - Sala de mando - Superficie de sedimentador secundario - Vertedero del sedimentador secundario - Pasarelas - Cámara de cloración - Filtro en cámara de entrada - Otros. 9. Revisión general de equipos e instalaciones 10.Elaboración de informes mensuales de trabajos de mantenimiento por planta Preferentemente recibido de colegio secundario técnico. Disponibilidad full time. - ZONA DE TRABAJO TIMBUES AROCENA-SANTA FE Se ofrece continuidad laboral y remuneración acorde en relación de dependencia. -Requerimientos- Educación mínima: Secundaria 2 años de experiencia Edad: entre 28 y 55 años Palabras clave: operator, operario, operator",
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "computrabajo:E0BCDFD32989583361373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Arocena, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502447006",
+    "titulo": "ESPECIALISTA EN VENTAS DE PLANES CAR ONE",
+    "empresa": "Car One",
+    "ubicacion": "Tortuguitas, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/especialista-en-ventas-de-planes-car-one-at-car-one-4502447006",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4502447006",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502449326",
+    "titulo": "Director de contenidos",
+    "empresa": "Taiana Propiedades SRL",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/director-de-contenidos-at-taiana-propiedades-4502449326",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4502449326",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501688980",
+    "titulo": "Director/a General",
+    "empresa": "Grupo Consultores de Empresas",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/director-a-general-at-grupo-consultores-de-empresas-4501688980",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4501688980",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4500781447",
+    "titulo": "Jefe de operaciones",
+    "empresa": "AGROINDUSTRIAS VERDEFLOR",
+    "ubicacion": "Villa Dolores, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/jefe-de-operaciones-at-agroindustrias-verdeflor-4500781447",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4500781447",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Villa Dolores, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
     "portal_id": "DF0D07BD87123AB461373E686DCF3405",
     "titulo": "Repositores Externos (Eventual para cobertura de vacaciones)",
     "empresa": "Grupo Servicemen",
@@ -31,6 +133,74 @@
     "id": "computrabajo:0163E06E1444A1BE61373E686DCF3405",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Larroque, Entre Ríos»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501140912",
+    "titulo": "Sports Match Reporter / Data Scout – Argentina, Urdinarrain",
+    "empresa": "FeedConstruct",
+    "ubicacion": "Provincia de Entre Ríos, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-16T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sports-match-reporter-data-scout-%E2%80%93-argentina-urdinarrain-at-feedconstruct-4501140912",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4501140912",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Provincia de Entre Ríos, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502429254",
+    "titulo": "Staff Engineer Java/Node - Architecture",
+    "empresa": "Naranja X",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-16T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/staff-engineer-java-node-architecture-at-naranja-x-4502429254",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4502429254",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501199638",
+    "titulo": "Lider de Branding",
+    "empresa": "Randstad Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-16T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/lider-de-branding%09-at-randstad-argentina-4501199638",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4501199638",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4501184362",
+    "titulo": "Jefe/a de Comunicación y Marketing",
+    "empresa": "GRUPO BECON",
+    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-16T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/jefe-a-de-comunicaci%C3%B3n-y-marketing-at-grupo-becon-4501184362",
+    "descripcion": null,
+    "capturado": "2026-12-17T16:58:25.209080",
+    "id": "linkedin:4501184362",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
     ]
   },
   {
@@ -2519,262 +2689,6 @@
     "motivos_descarte": [
       "google_ads: «google ads»",
       "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495446515",
-    "titulo": "Piloto de dron",
-    "empresa": "Kairoo",
-    "ubicacion": "Pozo del Molle, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-03T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/piloto-de-dron-at-kairoo-4495446515",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495446515",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Pozo del Molle, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497863883",
-    "titulo": "Junior Physical Design Engineer",
-    "empresa": "Celero Communications",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-03T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/junior-physical-design-engineer-at-celero-communications-4497863883",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4497863883",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496989353",
-    "titulo": "VENDEDOR TELEFÓNICO CON EXPERIENCIA",
-    "empresa": "Voicenter S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-03T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-telef%C3%B3nico-con-experiencia-at-voicenter-s-a-4496989353",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4496989353",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496981676",
-    "titulo": "VENDEDOR TELEFÓNICO",
-    "empresa": "Voicenter S.A.",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-03T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/vendedor-telef%C3%B3nico-at-voicenter-s-a-4496981676",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4496981676",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497882350",
-    "titulo": "Administrativo de Plan de Ahorro",
-    "empresa": "Pire Rayen Automotores",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-03T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/administrativo-de-plan-de-ahorro-at-pire-rayen-automotores-4497882350",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4497882350",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "7410CD38D0C1AE4961373E686DCF3405",
-    "titulo": "Operador de Planta de Trituración – Plantista",
-    "empresa": "Selectium",
-    "ubicacion": "La Calera, Córdoba",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T19:08:27",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-planta-de-trituracion-plantista-explotacion-minera-a-cielo-abierto-en-la-calera-7410CD38D0C1AE4961373E686DCF3405",
-    "descripcion": "Puesto: Operador de Planta de Trituración – Plantista Lugar de trabajo: Dumesnil, Córdoba. Nos encontramos en la búsqueda de Operadores de Planta de Trituración para incorporarse a una empresa del rubro industrial/minero. Principales responsabilidades: - Operar y supervisar el funcionamiento de la planta de trituración y clasificación de áridos. - Controlar el proceso productivo y el correcto funcionamiento de los equipos. - Detectar fallas o inconvenientes operativos y colaborar en su resolución. - Realizar tareas generales de limpieza, lubricación y mantenimiento básico de los equipos. - Cumplir con las normas de seguridad y los procedimientos de trabajo. Requisitos: - Experiencia previa en operación de plantas de trituración, clasificación de áridos o procesos industriales similares. - Se valorará conocimiento de trituradoras, zarandas, cintas transportadoras y equipos asociados. - Capacidad para resolver inconvenientes operativos y trabajar con autonomía. - Disponibilidad para realizar tareas en altura y en ambientes de trabajo al aire libre. - Residencia en Dumesnil, La Calera, Saldán, Villa Allende, Unquillo o zonas cercanas. - Preferentemente contar con movilidad propia o medios de traslado confiables. Competencias valoradas: Responsabilidad, puntualidad, compromiso, predisposición, adaptabilidad y capacidad para trabajar en equipo. Jornada laboral: Lunes a Viernes, horario de referencia de 7 a 17 hs, con posibles ajustes según temporada y necesidades operativas. Disponibilidad para Sábados de 07 a 12 hs Se valorarán especialmente los candidatos con experiencia concreta en plantas de trituración y clasificación.-Requerimientos- Educación mínima: Primaria 2 años de experiencia Palabras clave: operator, operario, operator, piso, vivienda, inmobiliario, inmueble, condominio, edificio, planta, floor",
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "computrabajo:7410CD38D0C1AE4961373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «La Calera, Córdoba»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "0B5A8C8B1307468D61373E686DCF3405",
-    "titulo": "Operador de bodega Tunuyán",
-    "empresa": "Grupo Peñaflor",
-    "ubicacion": "Maipú, Mendoza",
-    "modalidad": null,
-    "salario": "$ 700.000",
-    "fecha_publicacion": "2026-12-02T14:08:33",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-bodega-tunuyan-en-maipu-0B5A8C8B1307468D61373E686DCF3405",
-    "descripcion": "OPERADOR DE BODEGA Si te interesa la elaboración de vinos, te gusta el trabajo operativo en bodega y querés formar parte de un equipo dinámico, ¡esta oportunidad es para vos! Tareas: Cargar y descargar camiones de vino con mangueras, bombas y tuberías. Realizar trasiegos, cortes, descubes, desborres y clarificación. Realizar agregados a vinos según orden de trabajo (SO2, ácidos, etc.). Tomar muestras de mostos y vinos para análisis. Limpiar y mantener tanques, vasijas y equipos del sector. Requisitos: Título técnico completo. 1 a 2 años de experiencia en posiciones similares. Manejo básico de Excel y Word. Asunto: OPERADOR DE BODEGA. -Requerimientos- Educación mínima: Secundaria años de experiencia Palabras clave: operator, operario, operator, warehouse, storehouse, almacen",
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "computrabajo:0B5A8C8B1307468D61373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Maipú, Mendoza»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495446339",
-    "titulo": "Operador de Almacen",
-    "empresa": "Clusterciar",
-    "ubicacion": "Fray Luis Beltrán, Provincia de Río Negro, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-almacen-at-clusterciar-4495446339",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495446339",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Fray Luis Beltrán, Provincia de Río Negro, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495435121",
-    "titulo": "CATALOGADOR/A ECOMMERCE",
-    "empresa": "Equipo Vallejo",
-    "ubicacion": "San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/catalogador-a-ecommerce-at-equipo-vallejo-4495435121",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495435121",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495408236",
-    "titulo": "Analista de contabilidad",
-    "empresa": "Empresa Confidencial",
-    "ubicacion": "Posadas, Misiones, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-de-contabilidad-at-empresa-confidencial-4495408236",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495408236",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Posadas, Misiones, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495191886",
-    "titulo": "Operador de Planta Compresora por 12 meses - Tratayén",
-    "empresa": "Adecco",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-de-planta-compresora-por-12-meses-tratay%C3%A9n-at-adecco-4495191886",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495191886",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4494894156",
-    "titulo": "Assistant Operator 2",
-    "empresa": "Expro",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/assistant-operator-2-at-expro-4494894156",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4494894156",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497650507",
-    "titulo": "Analista Jr. de Talento y Desarrollo",
-    "empresa": "Main Clue",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-jr-de-talento-y-desarrollo-at-main-clue-4497650507",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4497650507",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495451033",
-    "titulo": "Asesor de Ventas Telefónico",
-    "empresa": "PROXIMO",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-de-ventas-telef%C3%B3nico-at-proximo-4495451033",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4495451033",
-    "motivos_descarte": [
-      "ventas: «ventas»",
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497842107",
-    "titulo": "AUXILIAR C DE OPERACIONES - Jujuy",
-    "empresa": "Aeropuertos Argentina",
-    "ubicacion": "Jujuy, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-02T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/auxiliar-c-de-operaciones-jujuy-at-aeropuertos-argentina-4497842107",
-    "descripcion": null,
-    "capturado": "2026-12-03T13:07:30.103081",
-    "id": "linkedin:4497842107",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Jujuy, Argentina»"
     ]
   }
 ]
