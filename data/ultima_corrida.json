@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-17T16:58:25.209080",
+  "inicio": "2026-12-18T16:31:16.790997",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -26,13 +26,35 @@
   ],
   "portales": {
     "bumeran": {
-      "estado": "ok",
+      "estado": "error",
       "encontrados": 0,
-      "errores": []
+      "errores": [
+        "periodista deportivo: HTTP 403",
+        "cronista: HTTP 403",
+        "redactor: HTTP 403",
+        "operador de sonido: HTTP 403",
+        "comunicador: HTTP 403",
+        "periodista: HTTP 403",
+        "productor periodístico: HTTP 403",
+        "editor web: HTTP 403",
+        "cobertura: HTTP 403",
+        "fútbol: HTTP 403",
+        "operador de audio: HTTP 403",
+        "Operador de consola: HTTP 403",
+        "Operador de estudio: HTTP 403",
+        "Operador de radio: HTTP 403",
+        "Productor radial: HTTP 403",
+        "Operador de aire: HTTP 403",
+        "Operador técnico: HTTP 403",
+        "Técnico de sonido: HTTP 403",
+        "Sonidista: HTTP 403",
+        "Productor de transmisiones deportivas: HTTP 403",
+        "Transmisiones deportivas: HTTP 403"
+      ]
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 53,
+      "encontrados": 52,
       "errores": []
     },
     "weremoto": {
@@ -64,43 +86,41 @@
     },
     "linkedin": {
       "estado": "parcial",
-      "encontrados": 165,
+      "encontrados": 191,
       "errores": [
-        "cobertura: HTTP 429",
-        "Operador técnico: HTTP 429",
-        "Sonidista: HTTP 429"
+        "Operador técnico: HTTP 429"
       ]
     },
     "indeed": {
       "estado": "error",
       "encontrados": 0,
       "errores": [
-        "periodista deportivo: HTTP 403",
-        "cronista: HTTP 403",
-        "redactor: HTTP 403",
-        "operador de sonido: HTTP 403",
-        "comunicador: HTTP 403",
-        "periodista: HTTP 403",
-        "productor periodístico: HTTP 403",
-        "editor web: HTTP 403",
-        "cobertura: HTTP 403",
-        "fútbol: HTTP 403",
-        "operador de audio: HTTP 403",
-        "Operador de consola: HTTP 403",
-        "Operador de estudio: HTTP 403",
-        "Operador de radio: HTTP 403",
-        "Productor radial: HTTP 403",
-        "Operador de aire: HTTP 403",
-        "Operador técnico: HTTP 403",
-        "Técnico de sonido: HTTP 403",
-        "Sonidista: HTTP 403",
-        "Productor de transmisiones deportivas: HTTP 403",
-        "Transmisiones deportivas: HTTP 403"
+        "periodista deportivo: Indeed respondió HTTP 401",
+        "cronista: Indeed respondió HTTP 401",
+        "redactor: Indeed respondió HTTP 401",
+        "operador de sonido: Indeed respondió HTTP 401",
+        "comunicador: Indeed respondió HTTP 401",
+        "periodista: Indeed respondió HTTP 401",
+        "productor periodístico: Indeed respondió HTTP 401",
+        "editor web: Indeed respondió HTTP 401",
+        "cobertura: Indeed respondió HTTP 401",
+        "fútbol: Indeed respondió HTTP 401",
+        "operador de audio: Indeed respondió HTTP 401",
+        "Operador de consola: Indeed respondió HTTP 401",
+        "Operador de estudio: Indeed respondió HTTP 401",
+        "Operador de radio: Indeed respondió HTTP 401",
+        "Productor radial: Indeed respondió HTTP 401",
+        "Operador de aire: Indeed respondió HTTP 401",
+        "Operador técnico: Indeed respondió HTTP 401",
+        "Técnico de sonido: Indeed respondió HTTP 401",
+        "Sonidista: Indeed respondió HTTP 401",
+        "Productor de transmisiones deportivas: Indeed respondió HTTP 401",
+        "Transmisiones deportivas: Indeed respondió HTTP 401"
       ]
     }
   },
-  "fin": "2026-12-17T17:07:52.547711",
-  "nuevos_totales": 37,
-  "publicados": 27,
-  "descartados": 10
+  "fin": "2026-12-18T16:39:56.130094",
+  "nuevos_totales": 62,
+  "publicados": 50,
+  "descartados": 12
 }

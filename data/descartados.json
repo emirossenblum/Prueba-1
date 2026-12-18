@@ -1,5 +1,73 @@
 [
   {
+    "portal": "linkedin",
+    "portal_id": "4502546410",
+    "titulo": "Vendedor - La Plata",
+    "empresa": "ON FIT",
+    "ubicacion": "La Plata, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-18T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-la-plata-at-on-fit-4502546410",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502546410",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «La Plata, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502084050",
+    "titulo": "Supervisor de Centro de Operaciones Agrícola (COA)",
+    "empresa": "Seaboard Energías Renovables y Alimentos",
+    "ubicacion": "El Tabacal, Salta, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-18T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-centro-de-operaciones-agr%C3%ADcola-coa-at-seaboard-energ%C3%ADas-renovables-y-alimentos-4502084050",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502084050",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «El Tabacal, Salta, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502524994",
+    "titulo": "Neonatólogo",
+    "empresa": "Clínica San Agustín",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-18T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/neonat%C3%B3logo-at-cl%C3%ADnica-san-agust%C3%ADn-4502524994",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502524994",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "computrabajo",
+    "portal_id": "A79C613F5A0B0BE961373E686DCF3405",
+    "titulo": "Bioquímico/a Cobertura Eventual (Turno Tarde)",
+    "empresa": "Grupo Gamma",
+    "ubicacion": "Rosario, Santa Fe",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T20:37:09",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-bioquimicoa-cobertura-eventual-turno-tarde-en-rosario-A79C613F5A0B0BE961373E686DCF3405",
+    "descripcion": "En Grupo Gamma, incorporaremos un/a Bioquímico/a para realizar una cobertura eventual en el laboratorio de Instituto Gamma. Buscamos un perfil dinámico, con vocación de servicio y precisión técnica para sumarse a un equipo de trabajo consolidado. Tus desafíos principales serán: El proceso y validación de toda la química del día, revisión continua y procesamiento de muestras pendientes. Calibración y mantenimiento de equipos cuando sea necesario. Procesamiento de hemogramas y orinas. Atención de consultas de pacientes. Cierre del laboratorio. Requisitos excluyentes: Formación: Título universitario de Bioquímico/a y matrícula profesional vigente. Experiencia: Mínimo 6 meses en laboratorios de análisis clínicos y práctica comprobable en extracción de sangre venosa y arterial. Disponibilidad horaria: de Lunes a Viernes de 12 a 20h (lunes y miércoles hasta 20:30hs) y Sábados por medio de 7:30 a 13:30hs Conocimientos valorados (no excluyentes): Operación de equipos automatizados cobas ROCHE. Manejo del sistema informático de laboratorio Infinity. ¿Qué ofrecemos? Contratación formal bajo relación de dependencia (modalidad eventual). Ubicación: Rosario Si cumplís con los requisitos y te resulta de interés la propuesta ¡esperamos tu postulación!. -Requerimientos- Educación mínima: Universitario 1 año de experiencia",
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "computrabajo:A79C613F5A0B0BE961373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe»"
+    ]
+  },
+  {
     "portal": "computrabajo",
     "portal_id": "4C557A8E5780219C61373E686DCF3405",
     "titulo": "Operarios/as de Limpieza  / Cobertura Vacaciones / Cañuelas",
@@ -31,6 +99,142 @@
     "id": "computrabajo:E0BCDFD32989583361373E686DCF3405",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Arocena, Santa Fe»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502031925",
+    "titulo": "Proyectista de Instrumentación y Control Sr. – Neuquén",
+    "empresa": "Clusterciar",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/proyectista-de-instrumentaci%C3%B3n-y-control-sr-%E2%80%93-neuqu%C3%A9n-at-clusterciar-4502031925",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502031925",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502482056",
+    "titulo": "Gerente de obras viales",
+    "empresa": "Consultora Rhatios",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-de-obras-viales-at-consultora-rhatios-4502482056",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502482056",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502016955",
+    "titulo": "Profe de Running",
+    "empresa": "Sprinters",
+    "ubicacion": "Ciudad de Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/profe-de-running-at-sprinters-4502016955",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502016955",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Ciudad de Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502022035",
+    "titulo": "Bilingual Exit Survey Interviewer",
+    "empresa": "Virtustant",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-exit-survey-interviewer-at-virtustant-4502022035",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502022035",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502013681",
+    "titulo": "Proyectista de Cañerías Sr. – Neuquén",
+    "empresa": "Clusterciar",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/proyectista-de-ca%C3%B1er%C3%ADas-sr-%E2%80%93-neuqu%C3%A9n-at-clusterciar-4502013681",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502013681",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502016902",
+    "titulo": "Ingeniero/a de Yacimiento",
+    "empresa": "Pan American Energy",
+    "ubicacion": "Comodoro Rivadavia, Provincia del Chubut, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-a-de-yacimiento-at-pan-american-energy-4502016902",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502016902",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Comodoro Rivadavia, Provincia del Chubut, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502038021",
+    "titulo": "Preparador Fisico de Categorias Formativas",
+    "empresa": "Gimnasia y Esgrima de Comodoro Rivadavia",
+    "ubicacion": "Santa Fe, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/preparador-fisico-de-categorias-formativas-4502038021",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502038021",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Santa Fe, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502471331",
+    "titulo": "Entrenador/a de Simulador",
+    "empresa": "Vicuña",
+    "ubicacion": "San Juan, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-17T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/entrenador-a-de-simulador-at-vicu%C3%B1a-4502471331",
+    "descripcion": null,
+    "capturado": "2026-12-18T16:31:16.790997",
+    "id": "linkedin:4502471331",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Juan, Argentina»"
     ]
   },
   {
