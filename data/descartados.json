@@ -1,6 +1,91 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4435303632",
+    "titulo": "Supervisor de Coiled Tubing",
+    "empresa": "Calfrac Well Services Argentina",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-19T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-de-coiled-tubing-at-calfrac-well-services-argentina-4435303632",
+    "descripcion": null,
+    "capturado": "2026-12-20T15:53:28.317749",
+    "id": "linkedin:4435303632",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4495827380",
+    "titulo": "Retail Sales Associate",
+    "empresa": "PUMA Group",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-19T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/retail-sales-associate-at-puma-group-4495827380",
+    "descripcion": null,
+    "capturado": "2026-12-20T15:53:28.317749",
+    "id": "linkedin:4495827380",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502805057",
+    "titulo": "Bilingual Exit Survey Interviewer",
+    "empresa": "Virtustant",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-19T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-exit-survey-interviewer-at-virtustant-4502805057",
+    "descripcion": null,
+    "capturado": "2026-12-20T15:53:28.317749",
+    "id": "linkedin:4502805057",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503300979",
+    "titulo": "Especialista en Ventas de Seguros de Salud – Inglés requerido (Remoto)",
+    "empresa": "Vacantes: Trabajo y Empleo",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-19T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/especialista-en-ventas-de-seguros-de-salud-%E2%80%93-ingl%C3%A9s-requerido-remoto-at-vacantes-trabajo-y-empleo-4503300979",
+    "descripcion": null,
+    "capturado": "2026-12-20T15:53:28.317749",
+    "id": "linkedin:4503300979",
+    "motivos_descarte": [
+      "ventas: «ventas»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504189594",
+    "titulo": "Paid Media Specialist Senior",
+    "empresa": "Universia Argentina",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-19T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/paid-media-specialist-senior-at-universia-argentina-4504189594",
+    "descripcion": null,
+    "capturado": "2026-12-20T15:53:28.317749",
+    "id": "linkedin:4504189594",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4504335651",
     "titulo": "Gerente comercial",
     "empresa": "Celotto Construcciones",
@@ -2602,159 +2687,6 @@
     "id": "linkedin:4498838693",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497717307",
-    "titulo": "PR Specialist",
-    "empresa": "Formulated Automation",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-05T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/pr-specialist-at-formulated-automation-4497717307",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4497717307",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496166480",
-    "titulo": "Ejecutivo de ventas de plan de ahorro",
-    "empresa": "Car One",
-    "ubicacion": "Tortuguitas, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-05T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-ventas-de-plan-de-ahorro-at-car-one-4496166480",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4496166480",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498843732",
-    "titulo": "Operario/a de producción",
-    "empresa": "Terragene",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-05T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operario-a-de-producci%C3%B3n-at-terragene-4498843732",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4498843732",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496149649",
-    "titulo": "Inspector tecnico de obra E&I QAQC",
-    "empresa": "Clusterciar",
-    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-tecnico-de-obra-e-i-qaqc-at-clusterciar-4496149649",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4496149649",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497567687",
-    "titulo": "Brand Manager",
-    "empresa": "Scale Up Recruiting Partners",
-    "ubicacion": "Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/brand-manager-at-scale-up-recruiting-partners-4497567687",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4497567687",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496155411",
-    "titulo": "Inspector/a Técnico/a de Obra – Mecánica y Piping (QA/QC)",
-    "empresa": "Clusterciar",
-    "ubicacion": "Rincón de los Sauces, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/inspector-a-t%C3%A9cnico-a-de-obra-%E2%80%93-mec%C3%A1nica-y-piping-qa-qc-at-clusterciar-4496155411",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4496155411",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rincón de los Sauces, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498510418",
-    "titulo": "(Fluent English) Customer Support Consultant (Remote)",
-    "empresa": "SupportYourApp",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/fluent-english-customer-support-consultant-remote-at-supportyourapp-4498510418",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4498510418",
-    "motivos_descarte": [
-      "ingles_alto: «fluent english»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498294272",
-    "titulo": "Openroad Designer / Diseñador/a de Openroad",
-    "empresa": "Bechtel Corporation",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/openroad-designer-dise%C3%B1ador-a-de-openroad-at-bechtel-corporation-4498294272",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4498294272",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498821981",
-    "titulo": "Field Operador 2 - Tubular Running Services",
-    "empresa": "Weatherford",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-04T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/field-operador-2-tubular-running-services-at-weatherford-4498821981",
-    "descripcion": null,
-    "capturado": "2026-12-05T18:59:39.413929",
-    "id": "linkedin:4498821981",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
     ]
   }
 ]
