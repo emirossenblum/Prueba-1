@@ -1,6 +1,346 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4504027007",
+    "titulo": "Ejecutivo para Customer Care - Rosario",
+    "empresa": "NeuralSoft",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-para-customer-care-rosario-at-neuralsoft-4504027007",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504027007",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504038223",
+    "titulo": "Software Engineer Android SR - Mobile Platform",
+    "empresa": "Naranja X",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/software-engineer-android-sr-mobile-platform-at-naranja-x-4504038223",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504038223",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504009992",
+    "titulo": "Ejecutivo de Venta SIRO",
+    "empresa": "Banco Roela",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-de-venta-siro-at-banco-roela-s-a-4504009992",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504009992",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503104554",
+    "titulo": "Gerente de Operaciones y Atencion al Paciente",
+    "empresa": "CIMA | Grupo Oulton",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-de-operaciones-y-atencion-al-paciente-at-cima-grupo-oulton-4503104554",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503104554",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502897367",
+    "titulo": "Jefe/a de Mantenimiento",
+    "empresa": "CIMA | Grupo Oulton",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/jefe-a-de-mantenimiento-at-cima-grupo-oulton-4502897367",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4502897367",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502843300",
+    "titulo": "Analista de Proyectos e Ingeniería",
+    "empresa": "BRF",
+    "ubicacion": "San Jorge, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-proyectos-e-ingenier%C3%ADa-at-mbrf-4502843300",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4502843300",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Jorge, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502884661",
+    "titulo": "Ingeniero de cálculo de estructuras",
+    "empresa": "Estudio Marchesi",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-de-c%C3%A1lculo-de-estructuras-at-estudio-marchesi-4502884661",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4502884661",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503112873",
+    "titulo": "Gerente de Proyecto - MENDOZA",
+    "empresa": "Adecco",
+    "ubicacion": "Ciudad de Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/gerente-de-proyecto-mendoza-at-adecco-4503112873",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503112873",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Ciudad de Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503109702",
+    "titulo": "Bilingual Spanish Client Support Executive",
+    "empresa": "BruntWork",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-spanish-client-support-executive-at-bruntwork-4503109702",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503109702",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503114237",
+    "titulo": "Bilingual Exit Survey Interviewer",
+    "empresa": "Virtustant",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-exit-survey-interviewer-at-virtustant-4503114237",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503114237",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503103155",
+    "titulo": "Oficial de Seguridad Informática Ssr / Sr",
+    "empresa": "Encode S.A.",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/oficial-de-seguridad-inform%C3%A1tica-ssr-sr-at-encode-s-a-4503103155",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503103155",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504822771",
+    "titulo": "Arqueólogo/a",
+    "empresa": "PROYECO, S.A.",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/arque%C3%B3logo-a-at-proyeco-s-a-4504822771",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504822771",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504806562",
+    "titulo": "Ingeniero/a de Procesos",
+    "empresa": "TETRA Technologies, Inc.",
+    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-a-de-procesos-at-tetra-technologies-inc-4504806562",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504806562",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504010939",
+    "titulo": "Operador de atención al cliente",
+    "empresa": "Banco Roela",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-de-atenci%C3%B3n-al-cliente-at-banco-roela-s-a-4504010939",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504010939",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504857644",
+    "titulo": "Jefe/a de Medición y Comunicaciones",
+    "empresa": "Litoralgas",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/jefe-a-de-medici%C3%B3n-y-comunicaciones-at-litoralgas-4504857644",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504857644",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503103908",
+    "titulo": "Programador tornos mecanizado CNC",
+    "empresa": "Adecco",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/programador-tornos-mecanizado-cnc-at-adecco-4503103908",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503103908",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4497354710",
+    "titulo": "Service Engineer",
+    "empresa": "Tetra Pak",
+    "ubicacion": "Rafaela, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/service-engineer-at-tetra-pak-4497354710",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4497354710",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rafaela, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4463629085",
+    "titulo": "Chofer Autoelevador Turno noche - Tienda Makro ( Neuquén)",
+    "empresa": "Cencosud",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-20T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/chofer-autoelevador-turno-noche-tienda-makro-neuqu%C3%A9n-at-cencosud-4463629085",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4463629085",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504524481",
+    "titulo": "Quality Assurance Engineer Ii - Argentina",
+    "empresa": "Capitolis",
+    "ubicacion": "Mendoza, Mendoza, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-20T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/quality-assurance-engineer-ii-argentina-at-capitolis-4504524481",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4504524481",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503614887",
+    "titulo": "Utility Systems Operator I – Open until 12/28/26",
+    "empresa": "New Mexico Association of Counties",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-20T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/utility-systems-operator-i-%E2%80%93-open-until-12-28-26-at-new-mexico-association-of-counties-4503614887",
+    "descripcion": null,
+    "capturado": "2026-12-21T19:58:55.329084",
+    "id": "linkedin:4503614887",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4435303632",
     "titulo": "Supervisor de Coiled Tubing",
     "empresa": "Calfrac Well Services Argentina",
@@ -2636,57 +2976,6 @@
     "id": "linkedin:4498998723",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Cutral Có, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496405544",
-    "titulo": "Gerente de granja",
-    "empresa": "Consulterra S.A.",
-    "ubicacion": "Rosario de la Frontera, Salta, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-06T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/gerente-de-granja-4496405544",
-    "descripcion": null,
-    "capturado": "2026-12-06T18:56:39.656110",
-    "id": "linkedin:4496405544",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario de la Frontera, Salta, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4454685187",
-    "titulo": "Drilling Solutions Engineer",
-    "empresa": "NOV",
-    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-06T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/drilling-solutions-engineer-at-nov-4454685187",
-    "descripcion": null,
-    "capturado": "2026-12-06T18:56:39.656110",
-    "id": "linkedin:4454685187",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498838693",
-    "titulo": "Graduate/Trainee",
-    "empresa": "TÜV Rheinland Group",
-    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-05T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/graduate-trainee-at-t%C3%BCv-rheinland-group-4498838693",
-    "descripcion": null,
-    "capturado": "2026-12-06T18:56:39.656110",
-    "id": "linkedin:4498838693",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
     ]
   }
 ]
