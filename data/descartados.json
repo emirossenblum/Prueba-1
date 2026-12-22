@@ -1,6 +1,193 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4504447739",
+    "titulo": "Analista Contable",
+    "empresa": "SCARABELLI | Executive Search",
+    "ubicacion": "Monte Cristo, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-contable-at-scarabelli-executive-search-4504447739",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4504447739",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Monte Cristo, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505415665",
+    "titulo": "Sales Executive - B2B",
+    "empresa": "America Digital",
+    "ubicacion": "Córdoba y alrededores, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sales-executive-b2b-at-ai-world-conference-4505415665",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4505415665",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba y alrededores, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505444185",
+    "titulo": "You Would Like To Join Terawatt But Do Not See A Role - Drop Your Resume Here!",
+    "empresa": "Terawatt",
+    "ubicacion": "San Francisco, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/you-would-like-to-join-terawatt-but-do-not-see-a-role-drop-your-resume-here%21-at-terawatt-4505444185",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4505444185",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Francisco, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505197683",
+    "titulo": "Asesor Comercial de Plan de Ahorro",
+    "empresa": "Autocity",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/asesor-comercial-de-plan-de-ahorro-at-autocity-4505197683",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4505197683",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503502064",
+    "titulo": "Operador Mantenimiento",
+    "empresa": "YPF SA",
+    "ubicacion": "Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-mantenimiento-at-ypf-4503502064",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4503502064",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504428817",
+    "titulo": "Heavy Equipment Operator – Open until 1/4/27",
+    "empresa": "New Mexico Association of Counties",
+    "ubicacion": "Rosario y alrededores",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/heavy-equipment-operator-%E2%80%93-open-until-1-4-27-at-new-mexico-association-of-counties-4504428817",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4504428817",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario y alrededores»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503505359",
+    "titulo": "Ingeniero de Campo",
+    "empresa": "Veolia | Water Tech",
+    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ingeniero-de-campo-at-veolia-water-tech-4503505359",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4503505359",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504462428",
+    "titulo": "Senior Google Ads Media Buyer",
+    "empresa": "Vysta Paid Media Group",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/senior-google-ads-media-buyer-at-vysta-paid-media-group-4504462428",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4504462428",
+    "motivos_descarte": [
+      "google_ads: «google ads»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504473046",
+    "titulo": "Google Ads Team Lead, Account Management",
+    "empresa": "Vysta Paid Media Group",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-22T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/google-ads-team-lead-account-management-at-vysta-paid-media-group-4504473046",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4504473046",
+    "motivos_descarte": [
+      "google_ads: «google ads»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4503133599",
+    "titulo": "Asesores Inmobiliarios Bariloche",
+    "empresa": "Inmobiliaria O'Keefe",
+    "ubicacion": "San Carlos de Bariloche, Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/asesores-inmobiliarios-bariloche-at-inmobiliaria-o-keefe-4503133599",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4503133599",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Carlos de Bariloche, Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504886588",
+    "titulo": "Sales Operative Support Analyst",
+    "empresa": "Millicom (Tigo)",
+    "ubicacion": "Funes, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-21T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sales-operative-support-analyst-at-millicom-tigo-4504886588",
+    "descripcion": null,
+    "capturado": "2026-12-22T17:45:01.114221",
+    "id": "linkedin:4504886588",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Funes, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4504027007",
     "titulo": "Ejecutivo para Customer Care - Rosario",
     "empresa": "NeuralSoft",
@@ -2823,159 +3010,6 @@
     "id": "linkedin:4497465820",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "0BF100BB92315EA561373E686DCF3405",
-    "titulo": "Operario de Deposito Centro de Distribución Salta Cobertura de vacaciones",
-    "empresa": "Grupo Gestión",
-    "ubicacion": "Salta, Salta",
-    "modalidad": null,
-    "salario": "$ 90.000",
-    "fecha_publicacion": "2026-12-07T17:06:17",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operario-de-deposito-centro-de-distribucion-salta-cobertura-de-vacaciones-en-salta-0BF100BB92315EA561373E686DCF3405",
-    "descripcion": "Importante centro de distribución localizado en la provincia de Salta Capital se encuentra en la búsqueda de operarios/as con experiencia en logísticas o centros de distribución. Se valorará : Experiencia previa en armado de pedidos, picking, control de stock, recepción de mercaderías en logísticas. Control de mercaderia Manejo de zorra eléctrica y radiofrecuencia Disponibilidad para realizar horas extras Residir en zona aledaña. Modalidad de trabajo: cubrir puesto por dias. Beneficios: -Sueldo acorde Si te interesa postulate por este medio, te esperamos! Ingresos Inmediatos!. -Requerimientos- Educación mínima: Secundaria años de experiencia Palabras clave: operator, operario, operator, distribution, distribucion, tourism, viaje, travel, vacaciones, holidays, turistico, tourist, turismo",
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "computrabajo:0BF100BB92315EA561373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Salta, Salta»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "30B4B1268DC7541461373E686DCF3405",
-    "titulo": "On City, selecciona Operador/a de Monitoreo Satelital",
-    "empresa": "ON CITY",
-    "ubicacion": "Santa Fe, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T16:07:04",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-on-city-selecciona-operadora-de-monitoreo-satelital-en-santa-fe-30B4B1268DC7541461373E686DCF3405",
-    "descripcion": "En On City nos encontramos en la búsqueda de un/a Operador/a de Monitoreo Satelital para nuestra administración central ¿Cuál será tu misión? Serás responsable de monitorear y controlar el cumplimiento de los protocolos de seguridad durante el traslado de mercadería, contribuyendo a la protección de los activos de la compañía y actuando preventivamente ante posibles incidentes. Principales responsabilidades Monitorear unidades de transporte mediante sistemas de rastreo satelital. Realizar el seguimiento de los vehículos durante todo el recorrido. Verificar el cumplimiento de protocolos y medidas de seguridad establecidos. Detectar y gestionar alertas, desvíos o incidencias operativas. Coordinar acciones con empresas de seguridad, logística, seguridad física y servicios técnicos. Gestionar activaciones de protocolos de emergencia y comunicación con fuerzas de seguridad cuando corresponda. Elaborar registros e informes de seguimiento. · Requisitos Secundario completo. Experiencia previa en puestos de seguridad, monitoreo, vigilancia o control operativo. (Excluyente) Manejo de herramientas informáticas. Condiciones Contratación bajo Convenio de Empleados de Comercio. Horarios rotativos (mañana, tarde y noche). Jornada con francos rotativos. Movilidad propia valorada para acceder según el turno asignado. Posición presencial. · ¿Qué tenemos para ofrecerte? Condiciones de contratación excelentes. Participación en nuestro programa de metas Día de cumpleaños libre. Descuentos corporativos y beneficios exclusivos que te van a encantar. ¿Te sumas? ¡Hacelo ahora y empezá a ser parte de algo grande! . -Requerimientos- Educación mínima: Secundaria años de experiencia Palabras clave: operator, operario, operator, monitorista",
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "computrabajo:30B4B1268DC7541461373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Santa Fe, Santa Fe»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4495716026",
-    "titulo": "Secretaria para consultorio",
-    "empresa": "Kroin S.A",
-    "ubicacion": "Bahía Blanca, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/secretaria-para-consultorio-4495716026",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4495716026",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Bahía Blanca, Provincia de Buenos Aires, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4497558897",
-    "titulo": "Analista Generalista de Recursos Humanos",
-    "empresa": "SCARABELLI | Executive Search",
-    "ubicacion": "Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/analista-generalista-de-recursos-humanos-at-scarabelli-executive-search-4497558897",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4497558897",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4496455828",
-    "titulo": "Profesionales Medicos con especialidad",
-    "empresa": "Clínica del Valle",
-    "ubicacion": "Comodoro Rivadavia, Provincia del Chubut, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/profesionales-medicos-con-especialidad-at-cl%C3%ADnica-del-valle-4496455828",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4496455828",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Comodoro Rivadavia, Provincia del Chubut, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498664277",
-    "titulo": "Senior Backend Engineer",
-    "empresa": "Techunting",
-    "ubicacion": "Mendoza, Mendoza, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/senior-backend-engineer-at-techunting-4498664277",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4498664277",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza, Mendoza, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498634995",
-    "titulo": "Control de Costos - Proyecto El Pachón",
-    "empresa": "Glencore",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/control-de-costos-proyecto-el-pach%C3%B3n-at-glencore-4498634995",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4498634995",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4499209392",
-    "titulo": "Technical Specialist 1, Protection, Control, and Automation",
-    "empresa": "LUMA Energy",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/technical-specialist-1-protection-control-and-automation-at-luma-energy-4499209392",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4499209392",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498998723",
-    "titulo": "Tuyển giáo viên và nhân viên tiếng Nhật",
-    "empresa": "Du học Nhật Bản Thanh Giang",
-    "ubicacion": "Cutral Có, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-07T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/tuy%E1%BB%83n-gi%C3%A1o-vi%C3%AAn-v%C3%A0-nh%C3%A2n-vi%C3%AAn-ti%E1%BA%BFng-nh%E1%BA%ADt-at-du-h%E1%BB%8Dc-nh%E1%BA%ADt-b%E1%BA%A3n-thanh-giang-4498998723",
-    "descripcion": null,
-    "capturado": "2026-12-08T00:06:06.337090",
-    "id": "linkedin:4498998723",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Cutral Có, Provincia de Neuquén, Argentina»"
     ]
   }
 ]
