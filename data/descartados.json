@@ -1,6 +1,193 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4481855919",
+    "titulo": "Sports Match Reporter / Data Scout – Argentina, La Rioja",
+    "empresa": "FeedConstruct",
+    "ubicacion": "La Rioja, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-25T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/sports-match-reporter-data-scout-%E2%80%93-argentina-la-rioja-at-feedconstruct-4481855919",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4481855919",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «La Rioja, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505253513",
+    "titulo": "Vendedor/a Rio Cuarto, Cordoba",
+    "empresa": "GRUPO CETROGAR",
+    "ubicacion": "Río Cuarto, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-25T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-rio-cuarto-cordoba-at-grupo-cetrogar-4505253513",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4505253513",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505248639",
+    "titulo": "Vendedor/a Jesus Maria, Córdoba",
+    "empresa": "GRUPO CETROGAR",
+    "ubicacion": "Jesús María, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-25T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vendedor-a-jesus-maria-c%C3%B3rdoba-at-grupo-cetrogar-4505248639",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4505248639",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Jesús María, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4482150402",
+    "titulo": "Retail Encargado de Local",
+    "empresa": "PUMA Group",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-25T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/retail-encargado-de-local-at-puma-group-4482150402",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4482150402",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504956197",
+    "titulo": "Bilingual Outreach Coordinator",
+    "empresa": "Cherry Assistant",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-outreach-coordinator-at-cherry-assistant-4504956197",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4504956197",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504994780",
+    "titulo": "ANALISTA DE GESTIÓN COMERCIAL",
+    "empresa": "Consultora Rhatios",
+    "ubicacion": "Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/analista-de-gesti%C3%B3n-comercial-at-consultora-rhatios-4504994780",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4504994780",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506322064",
+    "titulo": "Wordpress Developer (temporary contract)",
+    "empresa": "Applaudo",
+    "ubicacion": "Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/wordpress-developer-temporary-contract-at-applaudo-4506322064",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4506322064",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504960105",
+    "titulo": "Vacante: Gestor de Cobros y Captación de Clientes",
+    "empresa": "Tripalis",
+    "ubicacion": "Esperanza, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/vacante-gestor-de-cobros-y-captaci%C3%B3n-de-clientes-at-tripalis-4504960105",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4504960105",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Esperanza, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506195845",
+    "titulo": "Marine Operator - Offshore",
+    "empresa": "Golar LNG",
+    "ubicacion": "San Antonio Oeste, Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/marine-operator-offshore-at-golar-lng-4506195845",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4506195845",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Antonio Oeste, Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4496953613",
+    "titulo": "AUXILIAR C DE MANTENIMIENTO - EVENTUAL - Posadas",
+    "empresa": "Aeropuertos Argentina",
+    "ubicacion": "Posadas, Misiones, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/auxiliar-c-de-mantenimiento-eventual-posadas-at-aeropuertos-argentina-4496953613",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4496953613",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Posadas, Misiones, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505220412",
+    "titulo": "Verzorgende ig ouderen vb",
+    "empresa": "Middin",
+    "ubicacion": "Posadas, Misiones, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-24T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/verzorgende-ig-ouderen-vb-at-middin-4505220412",
+    "descripcion": null,
+    "capturado": "2026-12-25T17:25:42.242841",
+    "id": "linkedin:4505220412",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Posadas, Misiones, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4505948770",
     "titulo": "Videonalista de Fútbol",
     "empresa": "Club Social y Deportivo Argentinos del Sud",
@@ -2719,363 +2906,6 @@
     "id": "linkedin:4498764612",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501091160",
-    "titulo": "Comercial administrativo",
-    "empresa": "Neumáticos Corral",
-    "ubicacion": "San Luis, San Luis, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-11T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/comercial-administrativo-at-neum%C3%A1ticos-corral-4501091160",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4501091160",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Luis, San Luis, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501086295",
-    "titulo": "Planificador Workforce Management",
-    "empresa": "SOS Red de Asistencia",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-11T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/planificador-workforce-management-at-sos-red-de-asistencia-4501086295",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4501086295",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501079794",
-    "titulo": "Plantista (Horcrisa) - Timbúes",
-    "empresa": "Holcim Argentina",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-11T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/plantista-horcrisa-timb%C3%BAes-at-holcim-argentina-4501079794",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4501079794",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "34A0AE41A8D667BF61373E686DCF3405",
-    "titulo": "Operador/a de Cobranzas Tempranas y Tardías Jornada de 6 horas",
-    "empresa": "Gestion Compartida",
-    "ubicacion": "Caballito, Capital Federal",
-    "modalidad": "hibrido",
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T18:57:55",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-de-cobranzas-tempranas-y-tardias-jornada-de-6-horas-en-caballito-34A0AE41A8D667BF61373E686DCF3405",
-    "descripcion": "Operador/a de Cobranzas Tempranas | Jornada de 6 horas ¿Buscás tu primera experiencia laboral? Si te gusta hablar con la gente, sabés escuchar y te interesa aprender a negociar, esta oportunidad puede ser para vos. ¿Qué vas a hacer? Vas a llamar a clientes con pagos próximos a vencer o con pocos días de atraso. Tu tarea será escuchar su situación, conversar sobre cómo pueden ponerse al día y acordar un compromiso de pago. ¿Cómo es la propuesta? Jornada de 6 horas en un turno fijo asignado. Mañana de 8 a 14 h o tarde de 14 a 20 h. Modalidad Hibrida, Posibilidad de trabajar hasta dos días de forma remota, según el desempeño y las necesidades operativas. Convenio de Comercio · Relación de dependencia. ¿Qué necesitás para postularte? Secundario completo y manejo básico de Word y Excel. Valoramos que puedas comunicarte con claridad, mantener la calma ante una respuesta difícil y trabajar por objetivos. Si estás cursando o terminaste estudios terciarios o universitarios, tenés experiencia en atención al cliente, ventas telefónicas o cobranzas, o usaste algún sistema de gestión o CRM, ¡suma! No dudes en postularte!. -Requerimientos- Educación mínima: Terciario años de experiencia Palabras clave: operator, operario, operator",
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "computrabajo:34A0AE41A8D667BF61373E686DCF3405",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "457F4AE334301D6661373E686DCF3405",
-    "titulo": "Operador/a de Centro de Contactos",
-    "empresa": "Sociedad de Beneficencia Hospital Italiano",
-    "ubicacion": "Córdoba, Córdoba",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T15:57:55",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operadora-de-centro-de-contactos-en-cordoba-457F4AE334301D6661373E686DCF3405",
-    "descripcion": "Nos encontramos en la búsqueda de un/a Operador/a de Centro de Contactos para sumarse al equipo de Centro de contactos. Este puesto tiene como principal responsabilidad la atención y gestión de consultas, solicitudes y turnos de pacientes mediante canales telefónicos y WhatsApp, brindando orientación y derivando consultas a las áreas correspondientes. Principales tareas a desarrollar: Gestionar turnos médicos y estudios ambulatorios para el Hospital Italiano y las clínicas de la red, realizando las gestiones administrativas correspondientes. Brindar atención y orientación a pacientes mediante llamadas telefónicas y WhatsApp, resolviendo consultas y derivando aquellos casos que lo requieran. Gestionar reprogramaciones y cancelaciones de turnos ante contingencias médicas o equipos fuera de servicio, siguiendo las indicaciones de Dirección Médica. Requisitos del puesto: Residencia en la ciudad de Córdoba. Disponibilidad horaria presencial de 09:00 a 18:00 hs, de lunes a viernes. Estudios: secundario completo (Excluyente). Ofrecemos: Modalidad de contrataciónRelación de dependencia. Remuneración acorde al Convenio Colectivo de Trabajo de Sanidad.-Requerimientos- Educación mínima: Secundaria años de experiencia Edad: entre 20 y 30 años Palabras clave: operator, operario, operator",
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "computrabajo:457F4AE334301D6661373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498700540",
-    "titulo": "CRONISTA PARA MITRE INFORMA PRIMERO",
-    "empresa": "Radio Mitre",
-    "ubicacion": "Mendoza y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/cronista-para-mitre-informa-primero-at-radio-mitre-4498700540",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498700540",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mendoza y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498751551",
-    "titulo": "Colorista Automotriz",
-    "empresa": "Pintureria Puntocolor",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/colorista-automotriz-4498751551",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498751551",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4499741963",
-    "titulo": "Gerente General de Establecimiento Hotelero",
-    "empresa": "Yakú Chile",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/gerente-general-de-establecimiento-hotelero-at-yak%C3%BA-chile-4499741963",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4499741963",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498327152",
-    "titulo": "Productor Asesor de Seguros",
-    "empresa": "Organizacion de Seguros Perez Garcia",
-    "ubicacion": "Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/productor-asesor-de-seguros-4498327152",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498327152",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498758997",
-    "titulo": "Asesor/a Comercial - Río Cuarto",
-    "empresa": "Mutual Jerárquicos",
-    "ubicacion": "Río Cuarto, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesor-a-comercial-r%C3%ADo-cuarto-at-mutual-jer%C3%A1rquicos-4498758997",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498758997",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Río Cuarto, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498780175",
-    "titulo": "Asesores/as Comerciales - Córdoba Capital",
-    "empresa": "Mutual Jerárquicos",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asesores-as-comerciales-c%C3%B3rdoba-capital-at-mutual-jer%C3%A1rquicos-4498780175",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498780175",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500845226",
-    "titulo": "Retail Encargado de Local",
-    "empresa": "PUMA Group",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/retail-encargado-de-local-at-puma-group-4500845226",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4500845226",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501040971",
-    "titulo": "Civil Structural Designer / Diseñador/a Civil Estructural",
-    "empresa": "Bechtel Corporation",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/civil-structural-designer-dise%C3%B1ador-a-civil-estructural-at-bechtel-corporation-4501040971",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4501040971",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498780854",
-    "titulo": "Técnico de obra para Ankaloo empresa constructora de Córdoba",
-    "empresa": "Jessica Elliott Consultoría",
-    "ubicacion": "Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-de-obra-para-ankaloo-empresa-constructora-de-c%C3%B3rdoba-at-jessica-elliott-consultor%C3%ADa-4498780854",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498780854",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Santa Fe, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500894071",
-    "titulo": "ASIC Design Engineer",
-    "empresa": "Celero Communications",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/asic-design-engineer-at-celero-communications-4500894071",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4500894071",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501056505",
-    "titulo": "Civil Structural Engineer / Ingeniero/a Civil Estructural",
-    "empresa": "Bechtel Corporation",
-    "ubicacion": "San Juan, San Juan, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/civil-structural-engineer-ingeniero-a-civil-estructural-at-bechtel-corporation-4501056505",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4501056505",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «San Juan, San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500679430",
-    "titulo": "Emergency Communications Specialist I Basic (911 Dispatcher) – Open until 1/1/27",
-    "empresa": "New Mexico Association of Counties",
-    "ubicacion": "Rosario y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/emergency-communications-specialist-i-basic-911-dispatcher-%E2%80%93-open-until-1-1-27-at-new-mexico-association-of-counties-4500679430",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4500679430",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500690216",
-    "titulo": "Emergency Communications Specialist 1 – Advanced – Open until 1/1/27",
-    "empresa": "New Mexico Association of Counties",
-    "ubicacion": "Rosario y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/emergency-communications-specialist-1-%E2%80%93-advanced-%E2%80%93-open-until-1-1-27-at-new-mexico-association-of-counties-4500690216",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4500690216",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500821295",
-    "titulo": "Operadores/as de Call Center – Ventas Outbound!",
-    "empresa": "Increxa",
-    "ubicacion": "Buenos Aires y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operadores-as-de-call-center-%E2%80%93-ventas-outbound%21-at-increxa-4500821295",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4500821295",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4498728572",
-    "titulo": "Operadores/as de Planta Industrial - Gran Rosario",
-    "empresa": "JoffreHR",
-    "ubicacion": "Rosario y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operadores-as-de-planta-industrial-gran-rosario-at-joffrehr-4498728572",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4498728572",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4499658037",
-    "titulo": "Operador/a Polifuncional",
-    "empresa": "LOMA NEGRA",
-    "ubicacion": "Zapala, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-10T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-a-polifuncional-at-loma-negra-4499658037",
-    "descripcion": null,
-    "capturado": "2026-12-11T03:57:29.628292",
-    "id": "linkedin:4499658037",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Zapala, Provincia de Neuquén, Argentina»"
     ]
   }
 ]
