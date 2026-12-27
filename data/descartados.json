@@ -1,6 +1,126 @@
 [
   {
     "portal": "linkedin",
+    "portal_id": "4504734588",
+    "titulo": "Camarero",
+    "empresa": "Punto bar cipolletti",
+    "ubicacion": "Cipolletti, Provincia de Río Negro, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-27T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/camarero-4504734588",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4504734588",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Cipolletti, Provincia de Río Negro, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504732833",
+    "titulo": "Bilingual Exit Survey Interviewer",
+    "empresa": "Virtustant",
+    "ubicacion": "Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-27T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/bilingual-exit-survey-interviewer-at-virtustant-4504732833",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4504732833",
+    "motivos_descarte": [
+      "ingles_alto: «bilingual»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506612238",
+    "titulo": "Entrepreneur(euse)s et superviseur(e)s de l'aménagement et de l'entretien paysager",
+    "empresa": "CAMPING LES CEDRES",
+    "ubicacion": "Coronel Rodolfo S Domínguez, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-26T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/entrepreneur-euse-s-et-superviseur-e-s-de-l-am%C3%A9nagement-et-de-l-entretien-paysager-at-camping-les-cedres-4506612238",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4506612238",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Coronel Rodolfo S Domínguez, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506600829",
+    "titulo": "Supervisor/A De Obra – Montajes Metalúrgicos | Rosario",
+    "empresa": "AIM Rosario",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-26T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-a-de-obra-%E2%80%93-montajes-metal%C3%BArgicos-rosario-at-aim-rosario-4506600829",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4506600829",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4502598397",
+    "titulo": "Inspector Nivel 2 RT y UT – Oficina Técnica y Coordinación",
+    "empresa": "Molise Construcciones SRL",
+    "ubicacion": "Centenario, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-26T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/inspector-nivel-2-rt-y-ut-%E2%80%93-oficina-t%C3%A9cnica-y-coordinaci%C3%B3n-at-molise-construcciones-srl-4502598397",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4502598397",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Centenario, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4504706605",
+    "titulo": "Comercial inmobiliario",
+    "empresa": "Goncebate Loscalzo Negocios Inmobiliarios",
+    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-26T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/comercial-inmobiliario-4504706605",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4504706605",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4505504307",
+    "titulo": "Operador/a de Televentas",
+    "empresa": "Grupo Chacomer",
+    "ubicacion": "Rosario, Santa Fe, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-26T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-a-de-televentas-at-grupo-chacomer-4505504307",
+    "descripcion": null,
+    "capturado": "2026-12-27T17:08:53.845072",
+    "id": "linkedin:4505504307",
+    "motivos_descarte": [
+      "ventas: «ventas»",
+      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
     "portal_id": "4504701460",
     "titulo": "Arquitecto administrativo",
     "empresa": "Nadia Sesmilo",
@@ -2667,58 +2787,6 @@
     "id": "linkedin:4500915934",
     "motivos_descarte": [
       "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500553761",
-    "titulo": "Emergency Communications Specialist 1 – Advanced – Open until 1/1/27",
-    "empresa": "New Mexico Association of Counties",
-    "ubicacion": "Rosario y alrededores",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-12T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/emergency-communications-specialist-1-%E2%80%93-advanced-%E2%80%93-open-until-1-1-27-at-new-mexico-association-of-counties-4500553761",
-    "descripcion": null,
-    "capturado": "2026-12-13T02:25:48.373099",
-    "id": "linkedin:4500553761",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Rosario y alrededores»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501719536",
-    "titulo": "Company Man Workover",
-    "empresa": "HumanArt+",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-12T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/company-man-workover-at-humanart%2B-4501719536",
-    "descripcion": null,
-    "capturado": "2026-12-13T02:25:48.373099",
-    "id": "linkedin:4501719536",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500572548",
-    "titulo": "Operador/a de Televentas",
-    "empresa": "Grupo Chacomer",
-    "ubicacion": "Rosario, Santa Fe, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-12T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/operador-a-de-televentas-at-grupo-chacomer-4500572548",
-    "descripcion": null,
-    "capturado": "2026-12-13T02:25:48.373099",
-    "id": "linkedin:4500572548",
-    "motivos_descarte": [
-      "ventas: «ventas»",
-      "ubicacion fuera de zona: «Rosario, Santa Fe, Argentina»"
     ]
   }
 ]
