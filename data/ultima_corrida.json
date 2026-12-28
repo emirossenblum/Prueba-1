@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-27T17:08:53.845072",
+  "inicio": "2026-12-28T21:13:42.807064",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -32,7 +32,7 @@
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 46,
+      "encontrados": 53,
       "errores": []
     },
     "weremoto": {
@@ -64,7 +64,7 @@
     },
     "linkedin": {
       "estado": "ok",
-      "encontrados": 160,
+      "encontrados": 179,
       "errores": []
     },
     "indeed": {
@@ -95,8 +95,8 @@
       ]
     }
   },
-  "fin": "2026-12-27T17:16:44.364653",
-  "nuevos_totales": 46,
-  "publicados": 39,
-  "descartados": 7
+  "fin": "2026-12-28T21:21:44.386965",
+  "nuevos_totales": 69,
+  "publicados": 51,
+  "descartados": 18
 }
