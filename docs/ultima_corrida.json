@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-28T21:13:42.807064",
+  "inicio": "2026-12-29T18:21:13.920090",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -27,12 +27,12 @@
   "portales": {
     "bumeran": {
       "estado": "ok",
-      "encontrados": 0,
+      "encontrados": 1,
       "errores": []
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 53,
+      "encontrados": 58,
       "errores": []
     },
     "weremoto": {
@@ -63,9 +63,14 @@
       ]
     },
     "linkedin": {
-      "estado": "ok",
-      "encontrados": 179,
-      "errores": []
+      "estado": "parcial",
+      "encontrados": 153,
+      "errores": [
+        "cobertura: HTTP 429",
+        "Técnico de sonido: HTTP 429",
+        "Productor de transmisiones deportivas: HTTP 429",
+        "Transmisiones deportivas: HTTP 429"
+      ]
     },
     "indeed": {
       "estado": "error",
@@ -95,8 +100,8 @@
       ]
     }
   },
-  "fin": "2026-12-28T21:21:44.386965",
-  "nuevos_totales": 69,
-  "publicados": 51,
-  "descartados": 18
+  "fin": "2026-12-29T18:30:41.389477",
+  "nuevos_totales": 57,
+  "publicados": 44,
+  "descartados": 13
 }
