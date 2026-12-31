@@ -1,5 +1,107 @@
 [
   {
+    "portal": "computrabajo",
+    "portal_id": "5CAF7FF14156B32D61373E686DCF3405",
+    "titulo": "Operador IT",
+    "empresa": "Delfos Operador Mayorista SRL",
+    "ubicacion": "Córdoba, Córdoba",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-31T17:18:16",
+    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-it-en-cordoba-5CAF7FF14156B32D61373E686DCF3405",
+    "descripcion": "Nos encontramos en la búsqueda de un/a Operador IT para incorporarse a nuestro equipo de trabajo en Córdoba. Principales responsabilidades: Integración de plataformas y desarrollo de APIs. Desarrollo Backend y automatización de procesos operativos. Operación, monitoreo de sistemas y resolución de incidentes. Ejecución de pruebas y control de calidad técnico (QA). Gestión de seguridad, respaldos y documentación técnica. Participación en iniciativas de mejora continua, análisis funcional y proyectos de implementación. Requisitos: Formación técnica superior o universitaria, completa o en etapa avanzada, en Desarrollo de Software, Programación, Ingeniería en Sistemas de Información o carreras afines. Experiencia comprobable en desarrollo Backend, integración de sistemas mediante APIs o soporte técnico avanzado de aplicaciones. Sólidos conocimientos de Python y experiencia práctica con frameworks web, preferentemente Django, Flask o FastAPI. Dominio de SQL y experiencia en bases de datos relacionales como MySQL o PostgreSQL. Se valorarán conocimientos de bases de datos no relacionales como MongoDB. Experiencia en integración de servicios REST/SOAP y manejo fluido de Postman o herramientas equivalentes Manejo de entornos Linux y Windows, incluyendo navegación, lectura de logs, gestión de servicios, despliegues básicos y ejecución de scripts desde consola o terminal. Conocimientos de Git y GitHub para control de versiones y trabajo colaborativo. Buen manejo de Excel para cruce de datos, auditorías de información y análisis operativo. Disponibilidad para trabajar full time y presencial. Lugar de trabajo y condiciones: Ubicación: Zona Norte Cerro de las Rosas, Córdoba. Jornada laboral: Lunes a viernes de 09:00 a 18:00 hs. Presencial. Sábados de por medio de 09:30 a 13:00 hs. Home office. Si contás con experiencia en estas tecnologías y te interesa sumarte a nuestro equipo, ¡queremos conocerte! Envianos tu CV actualizado y nos pondremos en contacto con vos. -Requerimientos- Educación mínima: Universitario 2 años de experiencia Edad: entre 25 y 40 años Palabras clave: operator, operario, operator, tecnologias, la, informacion, it",
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "computrabajo:5CAF7FF14156B32D61373E686DCF3405",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506712420",
+    "titulo": "Supervisor Lider De Reconexión Cuadrillas Y Operaciones De Gas o obras",
+    "empresa": "Colección Talento",
+    "ubicacion": "San Agustín, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-31T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/supervisor-lider-de-reconexi%C3%B3n-cuadrillas-y-operaciones-de-gas-o-obras-at-colecci%C3%B3n-talento-4506712420",
+    "descripcion": null,
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "linkedin:4506712420",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «San Agustín, Córdoba, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4506727541",
+    "titulo": "Técnico Infraestructura – CCTV y Control de Accesos (Residentes en Plaza Huincul o Cutral Co)",
+    "empresa": "Stefanini LATAM",
+    "ubicacion": "Plaza Huincul, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-31T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/t%C3%A9cnico-infraestructura-%E2%80%93-cctv-y-control-de-accesos-residentes-en-plaza-huincul-o-cutral-co-at-stefanini-latam-4506727541",
+    "descripcion": null,
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "linkedin:4506727541",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Plaza Huincul, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4507815561",
+    "titulo": "Tuyển Giáo Viên Tiếng Nhật Tại Đà Nẵng",
+    "empresa": "Du học Nhật Bản Thanh Giang",
+    "ubicacion": "Neuquén, Provincia de Neuquén, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-31T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/tuy%E1%BB%83n-gi%C3%A1o-vi%C3%AAn-ti%E1%BA%BFng-nh%E1%BA%ADt-t%E1%BA%A1i-%C4%91%C3%A0-n%E1%BA%B5ng-at-du-h%E1%BB%8Dc-nh%E1%BA%ADt-b%E1%BA%A3n-thanh-giang-4507815561",
+    "descripcion": null,
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "linkedin:4507815561",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Neuquén, Provincia de Neuquén, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4507502463",
+    "titulo": "Operador (a) Ayudante de Caldera - Permanente - Villa Mercedes",
+    "empresa": "Cargill",
+    "ubicacion": "Villa Mercedes, San Luis, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/operador-a-ayudante-de-caldera-permanente-villa-mercedes-at-cargill-4507502463",
+    "descripcion": null,
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "linkedin:4507502463",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Villa Mercedes, San Luis, Argentina»"
+    ]
+  },
+  {
+    "portal": "linkedin",
+    "portal_id": "4507517362",
+    "titulo": "Ejecutivo Comercial IT",
+    "empresa": "SONDA",
+    "ubicacion": "Córdoba, Córdoba, Argentina",
+    "modalidad": null,
+    "salario": null,
+    "fecha_publicacion": "2026-12-30T00:00:00",
+    "url": "https://ar.linkedin.com/jobs/view/ejecutivo-comercial-it-at-sonda-4507517362",
+    "descripcion": null,
+    "capturado": "2026-12-31T18:17:46.117108",
+    "id": "linkedin:4507517362",
+    "motivos_descarte": [
+      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
+    ]
+  },
+  {
     "portal": "linkedin",
     "portal_id": "4505363616",
     "titulo": "Especialista Técnico en Mantenimiento Integral",
@@ -2230,40 +2332,6 @@
     ]
   },
   {
-    "portal": "computrabajo",
-    "portal_id": "4C557A8E5780219C61373E686DCF3405",
-    "titulo": "Operarios/as de Limpieza  / Cobertura Vacaciones / Cañuelas",
-    "empresa": "Grupo Ceta Argentina",
-    "ubicacion": "Cañuelas, Buenos Aires",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T12:58:35",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operariosas-de-limpieza--cobertura-vacaciones-canuelas-en-canuelas-4C557A8E5780219C61373E686DCF3405",
-    "descripcion": "En Metroyage, empresa de Grupo Ceta, con amplia trayectoria y reconocimiento en el mercado, nos encontramos en la búsqueda de operarios/as de maestranza para incorporarse a distintos servicios. Somos una empresa especializada en la tercerización de servicios de limpieza y mantenimiento, con una importante cartera de clientes y presencia en diferentes rubros, como oficinas, locales comerciales, consorcios e industrias. Principales responsabilidades: Limpieza en espacios comunes: oficinas, pasillos, baños, comedor, cocina, vidrios, etc. Manejo de aspiradora, lustradora e hidro-lavadora Requisitos: Experiencia previa en tareas de limpieza (Excluyente) Modalidad de trabajo: Contratación eventual Jornada: Full Time Residencia: Cañuelas y/o Zonas Aledañas Valoramos: Buena presencia y trato cordial. Disponibilidad y compromiso para cumplir con los horarios asignados. ¿Qué ofrecemos? Acompañamiento y seguimiento por parte de nuestro equipo de supervisión. Un ámbito de trabajo formal y organizado · Si contás con experiencia en experiencia previa en tareas descriptas y querés asumir un nuevo desafío profesional, ¡Postulate! Metroyage, orgullosos de pertenecer a Grupo Ceta.-Requerimientos- Educación mínima: Secundaria 2 años de experiencia Edad: entre 20 y 40 años Palabras clave: aseo, higiene, cleaning, limpieza, tourism, viaje, travel, vacaciones, holidays, turistico, tourist, turismo",
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "computrabajo:4C557A8E5780219C61373E686DCF3405",
-    "motivos_descarte": [
-      "ventas: «cartera de clientes»"
-    ]
-  },
-  {
-    "portal": "computrabajo",
-    "portal_id": "E0BCDFD32989583361373E686DCF3405",
-    "titulo": "Operador de Plantas Efluentes",
-    "empresa": "Bioingepro S.r.l",
-    "ubicacion": "Arocena, Santa Fe",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T11:59:30",
-    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-plantas-efluentes-en-arocena-E0BCDFD32989583361373E686DCF3405",
-    "descripcion": "Se ocupará del mantenimiento integral de nuestras plantas potabilizadoras Controlar correcto funcionamiento de la planta, toma de muestras, emisión de planillas de reportes e incidentes, limpieza del sector, mantenimiento general. Revisión general de equipos e instalaciones. 1. Medición del nivel de aceite en sopladores y reductores. 2. Controlar la presión de trabajo de los sopladores. 3. Controlar el estado de los filtros de aire de los sopladores. 4. Controlar el funcionamiento de los accionamientos de nivel de pozo de entrada y de salida. 5. Controlar el estado de las guías de las bombas del pozo de entrada y salida. 6. Controlar el estado de las uñas de enganche de las bombas del pozo de entrada y salida. 7. Confeccionar las planillas de control. 8. Limpieza de la planta y sus equipos, incluyendo: - Canasto de entrada - Sala de mando - Superficie de sedimentador secundario - Vertedero del sedimentador secundario - Pasarelas - Cámara de cloración - Filtro en cámara de entrada - Otros. 9. Revisión general de equipos e instalaciones 10.Elaboración de informes mensuales de trabajos de mantenimiento por planta Preferentemente recibido de colegio secundario técnico. Disponibilidad full time. - ZONA DE TRABAJO TIMBUES AROCENA-SANTA FE Se ofrece continuidad laboral y remuneración acorde en relación de dependencia. -Requerimientos- Educación mínima: Secundaria 2 años de experiencia Edad: entre 28 y 55 años Palabras clave: operator, operario, operator",
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "computrabajo:E0BCDFD32989583361373E686DCF3405",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Arocena, Santa Fe»"
-    ]
-  },
-  {
     "portal": "linkedin",
     "portal_id": "4502031925",
     "titulo": "Proyectista de Instrumentación y Control Sr. – Neuquén",
@@ -2397,142 +2465,6 @@
     "id": "linkedin:4502471331",
     "motivos_descarte": [
       "ubicacion fuera de zona: «San Juan, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4502447006",
-    "titulo": "ESPECIALISTA EN VENTAS DE PLANES CAR ONE",
-    "empresa": "Car One",
-    "ubicacion": "Tortuguitas, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/especialista-en-ventas-de-planes-car-one-at-car-one-4502447006",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4502447006",
-    "motivos_descarte": [
-      "ventas: «ventas»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4502449326",
-    "titulo": "Director de contenidos",
-    "empresa": "Taiana Propiedades SRL",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/director-de-contenidos-at-taiana-propiedades-4502449326",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4502449326",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501688980",
-    "titulo": "Director/a General",
-    "empresa": "Grupo Consultores de Empresas",
-    "ubicacion": "Neuquen, Provincia de Neuquén, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/director-a-general-at-grupo-consultores-de-empresas-4501688980",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4501688980",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Neuquen, Provincia de Neuquén, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4500781447",
-    "titulo": "Jefe de operaciones",
-    "empresa": "AGROINDUSTRIAS VERDEFLOR",
-    "ubicacion": "Villa Dolores, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-17T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/jefe-de-operaciones-at-agroindustrias-verdeflor-4500781447",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4500781447",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Villa Dolores, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501140912",
-    "titulo": "Sports Match Reporter / Data Scout – Argentina, Urdinarrain",
-    "empresa": "FeedConstruct",
-    "ubicacion": "Provincia de Entre Ríos, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/sports-match-reporter-data-scout-%E2%80%93-argentina-urdinarrain-at-feedconstruct-4501140912",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4501140912",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Provincia de Entre Ríos, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4502429254",
-    "titulo": "Staff Engineer Java/Node - Architecture",
-    "empresa": "Naranja X",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/staff-engineer-java-node-architecture-at-naranja-x-4502429254",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4502429254",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501199638",
-    "titulo": "Lider de Branding",
-    "empresa": "Randstad Argentina",
-    "ubicacion": "Córdoba, Córdoba, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/lider-de-branding%09-at-randstad-argentina-4501199638",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4501199638",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Córdoba, Córdoba, Argentina»"
-    ]
-  },
-  {
-    "portal": "linkedin",
-    "portal_id": "4501184362",
-    "titulo": "Jefe/a de Comunicación y Marketing",
-    "empresa": "GRUPO BECON",
-    "ubicacion": "Mar del Plata, Provincia de Buenos Aires, Argentina",
-    "modalidad": null,
-    "salario": null,
-    "fecha_publicacion": "2026-12-16T00:00:00",
-    "url": "https://ar.linkedin.com/jobs/view/jefe-a-de-comunicaci%C3%B3n-y-marketing-at-grupo-becon-4501184362",
-    "descripcion": null,
-    "capturado": "2026-12-17T16:58:25.209080",
-    "id": "linkedin:4501184362",
-    "motivos_descarte": [
-      "ubicacion fuera de zona: «Mar del Plata, Provincia de Buenos Aires, Argentina»"
     ]
   }
 ]
