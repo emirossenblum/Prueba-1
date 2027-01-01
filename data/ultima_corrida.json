@@ -1,5 +1,5 @@
 {
-  "inicio": "2026-12-31T18:17:46.117108",
+  "inicio": "2027-01-01T18:36:12.749524",
   "ventana_horas": 48,
   "terminos": [
     "periodista deportivo",
@@ -32,7 +32,7 @@
     },
     "computrabajo": {
       "estado": "ok",
-      "encontrados": 64,
+      "encontrados": 54,
       "errores": []
     },
     "weremoto": {
@@ -64,14 +64,19 @@
     },
     "linkedin": {
       "estado": "parcial",
-      "encontrados": 111,
+      "encontrados": 75,
       "errores": [
-        "fútbol: HTTP 429",
+        "operador de sonido: HTTP 429",
+        "comunicador: HTTP 429",
+        "productor periodístico: HTTP 429",
+        "cobertura: HTTP 429",
         "operador de audio: HTTP 429",
         "Operador de radio: HTTP 429",
         "Productor radial: HTTP 429",
+        "Operador de aire: HTTP 429",
         "Operador técnico: HTTP 429",
-        "Técnico de sonido: HTTP 429"
+        "Técnico de sonido: HTTP 429",
+        "Sonidista: HTTP 429"
       ]
     },
     "indeed": {
@@ -102,8 +107,8 @@
       ]
     }
   },
-  "fin": "2026-12-31T18:27:58.330707",
-  "nuevos_totales": 36,
-  "publicados": 30,
-  "descartados": 6
+  "fin": "2027-01-01T18:46:57.752204",
+  "nuevos_totales": 24,
+  "publicados": 19,
+  "descartados": 5
 }
